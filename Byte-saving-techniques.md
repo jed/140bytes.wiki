@@ -5,6 +5,13 @@ Arguments
 ---------
 * Use 1-letter positional arguments, in alphabetical order
 
+Since arguments will need to be as short as possible, and will likely be reused within their lifetime, it's best to treat them as positionals instead of trying to give them meaning through their name.
+
+```javascript
+function(t,d,v,i,f){...} // before
+function(a,b,c,d,e){...} // after
+```
+
 Variables
 ---------
 ### Use placeholder arguments instead of `var`
@@ -18,7 +25,21 @@ function(a,b){b=1;...}   // after
 
 ### Re-use variables where possible
 
+Careful reuse of a variable that is no longer needed can save bytes.
+
+```javascript
+setTimeout(function(){for(var i=10;i--;)... }, a) // before
+setTimeout(function(){for(a=10;i--;)... }, a)     // after
+```
+
 ### Assign wherever possible
+
+Since assignment returns the assigned value, perform assignment and evaluation at the same time to save bytes.
+
+```javascript
+a=this.localStorage;if(a){...} // before
+if(a=this.localStorage){...}   // after
+```
 
 ### Exploit coercion
 
@@ -28,7 +49,24 @@ Loops
 
 ### Use `for` over `while`
 
+`for` and `while` require the same number of bytes, but `for` gives you more control and assignment opportunity.
+
+```javascript
+while(i--){...} // before
+for(;i--;){...} // after
+
+i=10;while(i--){...} // before
+for(i=10;i--;){...}  // after
+```
+
 ### Use index presence to iterate arrays of truthy items
+
+When iterating over an array of objects that you know are truthy, short circuit on object presence to save bytes.
+
+```javascript
+for(a=[1,2,3,4,5],l=a.length,i=0;i<l;i++){b=a[i];...}
+for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
+```
 
 Operators
 ---------
