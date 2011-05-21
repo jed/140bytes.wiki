@@ -199,7 +199,7 @@ Host objects
 ------------
 ### Use host objects to avoid logic
 
-Instead of writing your own logic, you can [use browser anchor elements to parse URLs](https://gist.github.com/964849), and [text nodes to escape HTML](https://gist.github.com/964847).
+Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's[parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @jed's [escapeHTML](https://gist.github.com/964847).
 
 APIs
 ----
