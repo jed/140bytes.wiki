@@ -207,6 +207,8 @@ APIs
 
 ### Use extra bytes to provide default values
 
+### Do one thing and do it well
+
 Other resources
 ---------------
 * [Ben Alman](http://twitter.com/cowboy)'s explanation of his [JS1K entry](http://benalman.com/news/2010/08/organ1k-js1k-contest-entry/)
