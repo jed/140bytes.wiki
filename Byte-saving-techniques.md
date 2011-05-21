@@ -29,7 +29,7 @@ Careful reuse of a variable that is no longer needed can save bytes.
 
 ```javascript
 setTimeout(function(){for(var i=10;i--;)... }, a) // before
-setTimeout(function(){for(a=10;i--;)... }, a)     // after
+setTimeout(function(){for(a=10;a--;)... }, a)     // after
 ```
 
 ### Assign wherever possible
