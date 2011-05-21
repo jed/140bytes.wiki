@@ -82,6 +82,13 @@ Numbers
 -------
 ### Use `~~` and `0|` instead of `Math.floor`
 
+Both of these operator combos will floor numbers (note that since `~` has lower precedence than `|`, they are not identical).
+
+```javascript
+rand10=Math.floor(Math.random())*10 // before
+rand10=0|Math.random()*10           // after
+```
+
 ### Use `AeB` format for large denary numbers
 
 This is equivalent to `A*Math.pow(10,B)`.
@@ -114,6 +121,14 @@ Conditionals
 ------------
 ### Use `&&` and `||` where possible
 
+```javascript
+if(a)if(b)return c // before
+return a&&b&&c     // after
+
+if(!a)a=Infinity // before
+a||(a=Infinity)  // before
+```
+
 Arrays
 ------
 ### Use elision
@@ -141,6 +156,13 @@ Functions
 ### Use named functions for recursion
 
 ### Use named functions for saving state
+
+If state needs to be saved between function calls, name the function and use it as a container.
+
+```javascript
+function(i){return function(){console.log("called "+i+"times")}}(0) // before
+function a(){console.log("called "+(a.i=a.i+1||1)+"times")}         // after
+```
 
 ### Omit `()` on `new` calls w/o arguments
 
