@@ -185,6 +185,7 @@ While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 ```javascript
 r=new RegExp("{"+p+"}","g") // before
 r=eval("/{"+p+"}/g")        // after
+```
 
 Booleans
 --------
