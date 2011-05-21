@@ -190,11 +190,11 @@ Regular Expressions
 
 While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 
-### `eval` with a primitive is shorter than `new RegExp`
+### `eval` for a regexp literal can be shorter than `RegExp()`
 
 ```javascript
-r=new RegExp("{"+p+"}","g") // before
-r=eval("/{"+p+"}/g")        // after
+r=RegExp("{"+p+"}","g") // before
+r=eval("/{"+p+"}/g")    // after
 ```
 
 Booleans
