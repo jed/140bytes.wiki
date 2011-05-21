@@ -99,7 +99,7 @@ Operators
 
 ### Use `,` to chain expressions on one conditional line
 
-### Use `[]._` instead of `void 0`, instead of `undefined` (`""._` and `1.._`also work, but [are slower](http://jsperf.com/undefineds))
+### Use `[]._` instead of `void 0`, instead of `undefined` (`""._` and `1.._` also work, but [are slower](http://jsperf.com/undefineds))
 
 Numbers
 -------
@@ -236,7 +236,7 @@ Host objects
 ------------
 ### Use host objects to avoid logic
 
-Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's[parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @jed's [escapeHTML](https://gist.github.com/964847).
+Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's [parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @jed's [escapeHTML](https://gist.github.com/964847).
 
 APIs
 ----
