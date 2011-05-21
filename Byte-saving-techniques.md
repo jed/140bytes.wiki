@@ -56,3 +56,7 @@ APIs
 ----
 * Pass static data via argument where possible
 * Use extra bytes to provide default values
+
+Other resources
+---------------
+* [Ben Alman](http://twitter.com/cowboy)'s explanation of his [JS1K entry](http://benalman.com/news/2010/08/organ1k-js1k-contest-entry/)
