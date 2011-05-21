@@ -193,7 +193,7 @@ While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 ### `eval` for a regexp literal can be shorter than `RegExp()`
 
 ```javascript
-r=RegExp("{"+p+"}","g") // before
+r=new RegExp("{"+p+"}","g") // before
 r=eval("/{"+p+"}/g")    // after
 ```
 
