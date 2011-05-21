@@ -118,6 +118,24 @@ Arrays
 ------
 ### Use elision
 
+Array elision can be used in some cases to save bytes.
+
+```javascript
+[undefined,undefined,2] // before
+[,,2]                   // after
+```
+
+Booleans
+--------
+### Use `!` to create booleans
+
+`true` and `false` can be created by combining the `!` operator with numbers.
+
+```javascript
+[true,false] // before
+[!0,!1]      // after
+```
+
 Functions
 ---------
 ### Use named functions and recursion
