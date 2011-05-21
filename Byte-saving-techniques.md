@@ -103,7 +103,7 @@ million = 1e7     // after
 This is equivalent to A*Math.pow(2,B)`.
 ```javascript
 color = 0x100000 // before
-color = 1<<6     // after
+color = 1<<20    // after
 ```
 
 Strings
