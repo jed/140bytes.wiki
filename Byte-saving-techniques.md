@@ -117,8 +117,8 @@ rand10=0|Math.random()*10           // after
 This is equivalent to `A*Math.pow(10,B)`.
 
 ```javascript
-million = 1000000 // before
-million = 1e7     // after
+million=1000000 // before
+million=1e7     // after
 ```
 
 ### Use `A<<B` format for large binary numbers
@@ -126,8 +126,8 @@ million = 1e7     // after
 This is equivalent to A*Math.pow(2,B)`. See @jed's [rgb2hex](https://gist.github.com/983535) for an example.
 
 ```javascript
-color = 0x100000 // before
-color = 1<<20    // after
+color=0x100000 // before
+color=1<<20    // after
 ```
 
 Strings
