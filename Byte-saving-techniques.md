@@ -180,6 +180,12 @@ Regular Expressions
 
 While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 
+### `eval` with a primitive is shorter than `new RegExp`
+
+```javascript
+r=new RegExp("{"+p+"}","g") // before
+r=eval("/{"+p+"}/g")        // after
+
 Booleans
 --------
 ### Use `!` to create booleans
