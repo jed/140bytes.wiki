@@ -72,6 +72,13 @@ for(a=[1,2,3,4,5],l=a.length,i=0;i<l;i++){b=a[i];...}
 for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 ```
 
+### Use `for..in` with assignment to get the keys of an object
+
+```javascript
+a=[];for(b in window)a.push(window[b]) // before
+a=[];i=0;for(a[i++] in window);        // after
+```
+
 Operators
 ---------
 ### Understand operator precedence
@@ -137,6 +144,13 @@ html=text.link(url)                   // after
 
 Since the `.replace` method can take a function as it's second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
 
+### Use `Array` to repeat a string
+
+```javascript
+for(a="",i=32;i--;)a+=0 // before
+a=Array(33).join(0)     // after
+```
+
 Conditionals
 ------------
 ### Use `&&` and `||` where possible
@@ -159,6 +173,12 @@ Array elision can be used in some cases to save bytes. See @jed's [router](https
 [undefined,undefined,2] // before
 [,,2]                   // after
 ```
+
+Regular Expressions
+-------------------
+### Denormalize to shorten
+
+While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 
 Booleans
 --------
