@@ -34,7 +34,7 @@ setTimeout(function(){for(a=10;i--;)... }, a)     // after
 
 ### Assign wherever possible
 
-Since assignment returns the assigned value, perform assignment and evaluation at the same time to save bytes.
+Since assignment returns the assigned value, perform assignment and evaluation at the same time to save bytes. A good example of this is @jed's [JSONP](https://gist.github.com/962814) function, where the string `script` is assigned in the `createElement` method.
 
 ```javascript
 a=this.localStorage;if(a){...} // before
@@ -46,6 +46,8 @@ if(a=this.localStorage){...}   // after
 Loops
 -----
 ### Omit loop bodies
+
+If you can perform all the logic you need within the conditional part of a loop, you don't need the loop body. For an example, see @jed's [timeAgo](https://gist.github.com/965606) function.
 
 ### Use `for` over `while`
 
@@ -102,7 +104,8 @@ million = 1e7     // after
 
 ### Use `A<<B` format for large binary numbers
 
-This is equivalent to A*Math.pow(2,B)`.
+This is equivalent to A*Math.pow(2,B)`. 
+
 ```javascript
 color = 0x100000 // before
 color = 1<<20    // after
@@ -112,12 +115,25 @@ Strings
 -------
 ### Split using 0
 
-Save two bytes by using a number as a delimiter in a string to be split.
+Save two bytes by using a number as a delimiter in a string to be split, as seen in @jed's [timeAgo](https://gist.github.com/965606) function.
 
 ```javascript
 "alpha,bravo,charlie".split(",") // before
 "alpha0bravo0charlie".split(0)   // after
 ```
+
+### Use the little-known `.link` method
+
+Strings have a built-in `.link` method that creates an HTML link. This is used in @jed's [linkify](https://gist.github.com/962823) function.
+
+```javascript
+html="<a href='"+url+"'>"+text+"</a>" // before
+html=text.link(url)                   // after
+```
+
+### Use `replace` for powerful string iteration
+
+Since the `.replace` method can take a function as it's second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
 
 Conditionals
 ------------
@@ -135,7 +151,7 @@ Arrays
 ------
 ### Use elision
 
-Array elision can be used in some cases to save bytes.
+Array elision can be used in some cases to save bytes. See @jed's [router](https://gist.github.com/964605) API for a real-world example.
 
 ```javascript
 [undefined,undefined,2] // before
@@ -157,12 +173,14 @@ Functions
 ---------
 ### Use named functions for recursion
 
+Recursion is often more terse than looping, because it offloads bookkeeping to the stack. This is used in @jed's [walk](https://gist.github.com/964769) function.
+
 ### Use named functions for saving state
 
-If state needs to be saved between function calls, name the function and use it as a container.
+If state needs to be saved between function calls, name the function and use it as a container. This is used for a counter in @jed's [JSONP](https://gist.github.com/962814) function.
 
 ```javascript
-function(i){return function(){console.log("called "+i+"times")}}(0) // before
+function(i){return function(){console.log("called "+(++i)+"times")}}(0) // before
 function a(){console.log("called "+(a.i=a.i+1||1)+"times")}         // after
 ```
 
