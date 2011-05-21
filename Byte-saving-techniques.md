@@ -93,6 +93,8 @@ Operators
 ---------
 ### Understand operator precedence
 
+[This Mozilla page](https://developer.mozilla.org/en/JavaScript/Reference/Operators/Operator_Precedence) is an excellent resource to get started.
+
 ### Understand bitwise operator hacks
 
 ### Use `~` with indexOf to test presence
