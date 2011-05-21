@@ -99,7 +99,7 @@ Operators
 
 ### Use `,` to chain expressions on one conditional line
 
-### Use `void 0` instead of `undefined`
+### Use `''._` instead of `void 0`
 
 Numbers
 -------
