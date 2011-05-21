@@ -44,13 +44,33 @@ Numbers
 -------
 ### Use `~~` and `0|` instead of `Math.floor`
 
-### Use `*e*` format for large denary numbers
+### Use `AeB` format for large denary numbers
 
-### Use `*<<*` format for large binary numbers
+This is equivalent to `A*Math.pow(10,B)`.
+
+```javascript
+million = 1000000 // before
+million = 1e7     // after
+```
+
+### Use `A<<B` format for large binary numbers
+
+This is equivalent to A*Math.pow(2,B)`.
+```javascript
+color = 0x100000 // before
+color = 1<<6     // after
+```
 
 Strings
 -------
 ### Split using 0
+
+Save two bytes by using a number as a delimiter in a string to be split.
+
+```javascript
+"alpha,bravo,charlie".split(",") // before
+"alpha0bravo0charlie".split(0)   // after
+```
 
 Conditionals
 ------------
@@ -63,7 +83,15 @@ Arrays
 Functions
 ---------
 ### Use named functions and recursion
+
 ### Omit `()` on `new` calls w/o arguments
+
+`new Object` is equivalent to `new Object()`
+
+```javascript
+now = +new Date() // before
+now = +new Date   // after
+```
 
 Host objects
 ------------
