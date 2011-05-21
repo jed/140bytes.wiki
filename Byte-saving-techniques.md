@@ -43,6 +43,8 @@ if(a=this.localStorage){...}   // after
 
 ### Exploit coercion
 
+JavaScript coercion is a blessing and a curse, but sometimes it can be very useful. @jed's [pubsub](https://gist.github.com/976046) function decrements a variable from zero, and then concatenates the results with a string, which is exploited later as a split token to return the original string.
+
 Loops
 -----
 ### Omit loop bodies
@@ -104,7 +106,7 @@ million = 1e7     // after
 
 ### Use `A<<B` format for large binary numbers
 
-This is equivalent to A*Math.pow(2,B)`. 
+This is equivalent to A*Math.pow(2,B)`. See @jed's [rgb2hex](https://gist.github.com/983535) for an example.
 
 ```javascript
 color = 0x100000 // before
