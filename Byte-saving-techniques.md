@@ -16,12 +16,14 @@ Loops
 -----
 * Omit loop bodies
 * Use `for` over `while`
+* Use index presence to iterate arrays of truthy items
 
 Operators
 ---------
 * Understand operator precedence
 * Understand bitwise operator hacks
 * Use `~` with indexOf to test presence
+* Use `,` to chain expressions on one conditional line
 
 Numbers
 -------
