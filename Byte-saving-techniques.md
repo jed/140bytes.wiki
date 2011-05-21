@@ -36,6 +36,11 @@ setTimeout(function(){for(a=10;a--;)... }, a)     // after
 
 Since assignment returns the assigned value, perform assignment and evaluation at the same time to save bytes. A good example of this is @jed's [JSONP](https://gist.github.com/962814) function, where the string `script` is assigned in the `createElement` method.
 
+```javascript
+a=this.localStorage;if(a){...} // before
+if(a=this.localStorage){...}   // after
+```
+
 ### Use an array to swap variables
 
 An array can be used as a temporary placeholder to avoid declaring another variable.
@@ -44,11 +49,6 @@ An array can be used as a temporary placeholder to avoid declaring another varia
 var a=1,b=2,c;c=a;a=b;b=c // before
 var a=1,b=2;a=[b,b=a][0]  // after
 
-```
-
-```javascript
-a=this.localStorage;if(a){...} // before
-if(a=this.localStorage){...}   // after
 ```
 
 ### Exploit coercion
