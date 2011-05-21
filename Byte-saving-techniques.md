@@ -7,55 +7,73 @@ Arguments
 
 Variables
 ---------
-* Use placeholder arguments instead of `var`
-* Re-use variables where possible
-* Assign wherever possible
-* Exploit coercion
+### Use placeholder arguments instead of `var`
+
+Save bytes on the `var` declaration by putting placeholder arguments in the function declaration.
+
+```javascript
+function(a){var b=1;...} // before
+function(a,b){b=1;...}   // after
+```
+
+### Re-use variables where possible
+
+### Assign wherever possible
+
+### Exploit coercion
 
 Loops
 -----
-* Omit loop bodies
-* Use `for` over `while`
-* Use index presence to iterate arrays of truthy items
+### Omit loop bodies
+
+### Use `for` over `while`
+
+### Use index presence to iterate arrays of truthy items
 
 Operators
 ---------
-* Understand operator precedence
-* Understand bitwise operator hacks
-* Use `~` with indexOf to test presence
-* Use `,` to chain expressions on one conditional line
+### Understand operator precedence
+
+### Understand bitwise operator hacks
+
+### Use `~` with indexOf to test presence
+
+### Use `,` to chain expressions on one conditional line
 
 Numbers
 -------
-* Use `~~` and `0|` instead of `Math.floor`
-* Use `*e*` format for large denary numbers
-* Use `*<<*` format for large binary numbers
+### Use `~~` and `0|` instead of `Math.floor`
+
+### Use `*e*` format for large denary numbers
+
+### Use `*<<*` format for large binary numbers
 
 Strings
 -------
-* Split using 0
+### Split using 0
 
 Conditionals
 ------------
-* Use `&&` and `||` where possible
+### Use `&&` and `||` where possible
 
 Arrays
 ------
-* Use elision
+### Use elision
 
 Functions
 ---------
-* Use named functions and recursion
-* Omit `()` on `new` calls w/o arguments
+### Use named functions and recursion
+### Omit `()` on `new` calls w/o arguments
 
 Host objects
 ------------
-* Use host objects to avoid logic
+### Use host objects to avoid logic
 
 APIs
 ----
-* Pass static data via argument where possible
-* Use extra bytes to provide default values
+### Pass static data via argument where possible
+
+### Use extra bytes to provide default values
 
 Other resources
 ---------------
