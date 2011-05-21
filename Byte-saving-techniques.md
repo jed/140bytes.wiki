@@ -138,7 +138,9 @@ Booleans
 
 Functions
 ---------
-### Use named functions and recursion
+### Use named functions for recursion
+
+### Use named functions for saving state
 
 ### Omit `()` on `new` calls w/o arguments
 
@@ -152,6 +154,8 @@ now = +new Date   // after
 Host objects
 ------------
 ### Use host objects to avoid logic
+
+Instead of writing your own logic, you can [use browser anchor elements to parse URLs](https://gist.github.com/964849), and [text nodes to escape HTML](https://gist.github.com/964847).
 
 APIs
 ----
