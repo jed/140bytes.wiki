@@ -97,7 +97,17 @@ Operators
 
 ### Use `~` with indexOf to test presence
 
+```javascript
+hasAnF="This sentence has an f.".indexOf("f")>=0 // before
+hasAnF=~"This sentence has an f.".indexOf("f")   // after
+```
+
 ### Use `,` to chain expressions on one conditional line
+
+```javascript
+if(a){document.open();document.write("hello");document.close()}
+if(a)document.open(),document.write("hello"),document.close()
+```
 
 ### Use `[]._` instead of `void 0`, instead of `undefined` (`""._` and `1.._` also work, but [are slower](http://jsperf.com/undefineds))
 
