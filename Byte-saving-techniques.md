@@ -43,7 +43,7 @@ if(a=this.localStorage){...}   // after
 
 ### Exploit coercion
 
-JavaScript coercion is a blessing and a curse, but sometimes it can be very useful. @jed's [pubsub](https://gist.github.com/976046) function decrements a variable from zero, and then concatenates the results with a string, which is exploited later as a split token to return the original string.
+JavaScript coercion is a blessing and a curse, but sometimes it can be very useful. @jed's [pubsub](https://gist.github.com/976046) function decrements a negative variable, and then concatenates the results with a string, resulting in a string like `someString-123`, which is exploited later by using the hyphen as a split token to return the original string.
 
 Loops
 -----
