@@ -3,13 +3,22 @@ Byte-saving Techniques
 
 Arguments
 ---------
-* Use 1-letter positional arguments, in alphabetical order
+### Use 1-letter positional arguments, in alphabetical order
 
 Since arguments will need to be as short as possible, and will likely be reused within their lifetime, it's best to treat them as positionals instead of trying to give them meaning through their name.
 
 ```javascript
 function(t,d,v,i,f){...} // before
 function(a,b,c,d,e){...} // after
+```
+
+### Test argument presence instead of length
+
+Use `in` to check whether arguments were passed
+
+```javacript
+if(arguments.length<2)cb=alert
+1 in arguments||(cb=alert)
 ```
 
 Variables
