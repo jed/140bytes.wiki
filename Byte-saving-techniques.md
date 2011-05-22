@@ -139,12 +139,12 @@ This is equivalent to `A*Math.pow(10,B)`.
 
 ```javascript
 million=1000000 // before
-million=1e7     // after
+million=1e6     // after
 ```
 
 ### Use `A<<B` format for large binary numbers
 
-This is equivalent to A*Math.pow(2,B)`. See @jed's [rgb2hex](https://gist.github.com/983535) for an example.
+This is equivalent to `A*Math.pow(2,B)`. See @jed's [rgb2hex](https://gist.github.com/983535) for an example.
 
 ```javascript
 color=0x100000 // before
