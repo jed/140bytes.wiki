@@ -145,7 +145,7 @@ Numbers
 Both of these operator combos will floor numbers (note that since `~` has lower precedence than `|`, they are not identical).
 
 ```javascript
-rand10=Math.floor(Math.random())*10 // before
+rand10=Math.floor(Math.random()*10) // before
 rand10=0|Math.random()*10           // after
 ```
 
