@@ -127,6 +127,18 @@ with(document)open(),write("hello"),close()
 
 ### Use `[]._` instead of `void 0`, instead of `undefined` (`""._` and `1.._` also work, but [are slower](http://jsperf.com/undefineds))
 
+### Remove unnecessary space after an operator
+
+Whitespace isn't always needed after an operator, and sometimes may be omitted:
+
+```javascript
+return "hello" // before
+return"hello"  // after
+
+typeof [] // before
+typeof[]  // after
+```
+
 Numbers
 -------
 ### Use `~~` and `0|` instead of `Math.floor`
