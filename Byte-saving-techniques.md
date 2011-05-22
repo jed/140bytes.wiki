@@ -279,6 +279,19 @@ now = +new Date() // before
 now = +new Date   // after
 ```
 
+### The `return` statement
+
+When returning anything but a variable, there’s no need to use a space after `return`:
+
+```js
+return ['foo',42,'bar']; // before
+return['foo',42,'bar'];  // after
+return {x:42,y:417}; // before
+return{x:42,y:417};  // after
+return .01; // before
+return.01;  // after
+```
+
 Host objects
 ------------
 ### Use host objects to avoid logic
