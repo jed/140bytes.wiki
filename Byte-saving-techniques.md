@@ -1,6 +1,8 @@
 Byte-saving Techniques
 ======================
 
+This is a collection of JavaScript wizardry that can shave bytes off of your code. It's mainly intended as a reference for those creating entries for [140byt.es](https://gist.github.com/962807).
+
 Disclaimer
 ----------
 
