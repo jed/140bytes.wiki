@@ -19,11 +19,11 @@ function(a,b,c,d,e){...} // after
 
 ### Test argument presence instead of length
 
-Use `in` to check whether arguments were passed
+Use `in` to check whether a given argument was passed
 
 ```javascript
-arguments.length>1||(cb=alert)
-1 in arguments||(cb=alert)
+arguments.length>1||(cb=alert) // before
+1 in arguments||(cb=alert)     // after
 ```
 
 Variables
