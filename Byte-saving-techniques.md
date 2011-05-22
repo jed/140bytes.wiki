@@ -228,6 +228,10 @@ Array elision can be used in some cases to save bytes. See @jed's [router](https
 ```javascript
 [undefined,undefined,2] // before
 [,,2]                   // after
+
+// Note: Be mindful of elided elements at the end of the element list
+[2,undefined,undefined] // before length 3
+[2,,]                   // after length 2
 ```
 
 Regular Expressions
