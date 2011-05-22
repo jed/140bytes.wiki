@@ -151,6 +151,15 @@ color=0x100000 // before
 color=1<<20    // after
 ```
 
+### Use `1/0` instead of `Infinity`
+
+It’s shorter. Besides, division by zero gets you free internet points.
+
+```javascript
+Infinity // before
+1/0      // after
+```
+
 Strings
 -------
 ### Split using 0
