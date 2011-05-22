@@ -292,6 +292,16 @@ return .01; // before
 return.01;  // after
 ```
 
+### Use the right closure for the job
+
+If you need to execute a function instantly, use the most appropriate closure.
+
+```javascript
+;(function(){...})() // before
+new function(){...}  // after, if you plan on returning an object
+!function(){...}()      // after, if you don't need to return anything
+```
+
 Host objects
 ------------
 ### Use host objects to avoid logic
