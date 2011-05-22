@@ -132,9 +132,6 @@ with(document)open(),write("hello"),close()
 Whitespace isn't always needed after an operator, and sometimes may be omitted:
 
 ```javascript
-return "hello" // before
-return"hello"  // after
-
 typeof [] // before
 typeof[]  // after
 ```
