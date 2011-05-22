@@ -17,7 +17,7 @@ function(a,b,c,d,e){...} // after
 Use `in` to check whether arguments were passed
 
 ```javascript
-if(arguments.length<2)cb=alert
+arguments.length<2||(cb=alert)
 1 in arguments||(cb=alert)
 ```
 
