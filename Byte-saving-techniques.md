@@ -1,6 +1,11 @@
 Byte-saving Techniques
 ======================
 
+Disclaimer
+----------
+
+Outside of the 140bytes challenge or other code golf challenges, please be considerate and don’t pre-minify code you wish to share with others. We have minifiers for that.
+
 Arguments
 ---------
 ### Use 1-letter positional arguments, in alphabetical order
