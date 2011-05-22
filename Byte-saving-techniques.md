@@ -127,7 +127,7 @@ with(document){open();write("hello");close()}
 with(document)open(),write("hello"),close()
 ```
 
-### Use `[]._` instead of `void 0`, instead of `undefined` (`""._` and `1.._` also work, but [are slower](http://jsperf.com/undefineds))
+### Use `[]._` instead of `void 0`, instead of `undefined` (`""._`, `1.._` and `0[0]` also work, but [are slower](http://jsperf.com/undefineds))
 
 ### Remove unnecessary space after an operator
 
