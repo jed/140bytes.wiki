@@ -102,7 +102,7 @@ for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 
 ```javascript
 a=[];for(b in window)a.push(window[b]) // before
-a=[];i=0;for(a[i++] in window);        // after
+a=[];i=0;for(a[i++]in window);        // after
 ```
 
 Operators
