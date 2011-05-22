@@ -156,8 +156,8 @@ color=1<<20    // after
 It’s shorter. Besides, division by zero gets you free internet points.
 
 ```javascript
-Infinity // before
-1/0      // after
+[Infinity,-Infinity] // before
+[1/0,-1/0]           // after
 ```
 
 Strings
