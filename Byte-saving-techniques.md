@@ -302,11 +302,15 @@ new function(){...}  // after, if you plan on returning an object and can use `t
 !function(){...}()   // after, if you don't need to return anything
 ```
 
-Host objects
+In the browser
 ------------
-### Use host objects to avoid logic
+### Use browser objects to avoid logic
 
 Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's [parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @jed's [escapeHTML](https://gist.github.com/964847).
+
+### Use global scope
+
+Since `window` is the global object in a browser, you can directly reference any property of it. This is well known for things like `document` and `location`, but it's also useful for other properties like `innerWidth`, as shown in @bmiedlar's [screensaver](https://gist.github.com/981915).
 
 APIs
 ----
