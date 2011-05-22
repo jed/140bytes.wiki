@@ -265,8 +265,9 @@ Recursion is often more terse than looping, because it offloads bookkeeping to t
 If state needs to be saved between function calls, name the function and use it as a container. This is used for a counter in @jed's [JSONP](https://gist.github.com/962814) function.
 
 ```javascript
-function(i){return function(){console.log("called "+(++i)+"times")}}(0) // before
-function a(){console.log("called "+(a.i=a.i+1||1)+"times")}         // after
+function(i){return function(){console.log("called "+(++i)+" times")}}(0) // before
+(function a(){console.log("called "+(a.i=a.i+1||1)+" times")})           // after
+0,function a(){console.log("called "+(a.i=a.i+1||1)+" times")}           // another alternative
 ```
 
 ### Omit `()` on `new` calls w/o arguments
