@@ -10,9 +10,9 @@ Outside of the 140bytes challenge or other code golf challenges, please be consi
 
 Arguments
 ---------
-### Use 1-letter positional arguments, in alphabetical order
+### Use one-letter positional arguments, in alphabetical order
 
-Since arguments will need to be as short as possible, and will likely be reused within their lifetime, it's best to treat them as positionals instead of trying to give them meaning through their name.
+Since arguments will need to be as short as possible, and will likely be reused within their lifetime, it's best to treat them as positionals instead of trying to give them meaning through their name. While using one-letter names marginally aids readability for a single function, keeping a consistent approach helps readability across all functions.
 
 ```javascript
 function(t,d,v,i,f){...} // before
