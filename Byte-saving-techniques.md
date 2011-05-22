@@ -181,8 +181,8 @@ It’s shorter. Besides, division by zero gets you free internet points.
 When comparing numbers, it's often shorter to munge the value to 0 first.
 
 ```javascript
-a==1||console.log("not one")
-~-a||console.log("not one")
+a==1||console.log("not one") // before
+~-a||console.log("not one")  // after
 ```
 
 Strings
