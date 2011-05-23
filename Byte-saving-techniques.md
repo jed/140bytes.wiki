@@ -360,3 +360,5 @@ Other resources
 * [Marijn Haverbeke](http://twitter.com/marijnjh)'s explanation of his [JS1K entry](http://marijnhaverbeke.nl/js1k/)
 * [Suggested Closure Compiler optimizations](http://code.google.com/p/closure-compiler/issues/detail?id=36)
 * [Angus Croll](http://www.twitter.com/angusTweets)'s [blog](http://javascriptweblog.wordpress.com/)
+* [Martin Kleppe](http://www.twitter.com/aemkei)'s presentation about his [JS1K entry](https://docs.google.com/present/view?id=dds45w4x_65d3trmngn&pli=1)
+* [Aivo Paas](http://www.twitter.com/aivopaas)'s [jscrush](http://iteral.com/jscrush/)
