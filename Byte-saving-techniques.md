@@ -288,8 +288,8 @@ If state needs to be saved between function calls, name the function and use it 
 
 ```javascript
 function(i){return function(){console.log("called "+(++i)+" times")}}(0) // before
-(function a(){console.log("called "+(a.i=a.i+1||1)+" times")})           // after
-0,function a(){console.log("called "+(a.i=a.i+1||1)+" times")}           // another alternative
+(function a(){console.log("called "+(a.i=-~a.i)+" times")})           // after
+0,function a(){console.log("called "+(a.i=-~a.i)+" times")}           // another alternative
 ```
 
 ### Omit `()` on `new` calls w/o arguments
