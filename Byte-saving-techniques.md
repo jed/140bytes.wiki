@@ -185,6 +185,15 @@ a==1||console.log("not one") // before
 ~-a||console.log("not one")  // after
 ```
 
+### Use `~` to coerce any non-number to -1,
+
+Used together with the unary `-`, this is a great way to increment numerical variables not yet initialized. This is used on @jed's [JSONP](https://gist.github.com/986269) implementation.
+
+```javascript
+i=i||0;i++ // before
+i=-~i      // after
+```
+
 Strings
 -------
 ### Split using 0
