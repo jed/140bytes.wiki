@@ -16,7 +16,7 @@ domBuilder(
       [],
     [],
     [/BODY/],
-      [/DIV/, {id: "container"}]
+      [/DIV/, {id: "container"}],
         "Hello, world",
       [],
     [],
