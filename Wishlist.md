@@ -11,6 +11,9 @@ A function that turns a non-nested (fab)-style micro-DSL such as the following i
 domBuilder(
   [/HTML/],
     [/HEAD/],
+      [/TITLE/],
+        "Wouldn't this be cool?",
+      [],
     [],
     [/BODY/],
       [/DIV/, {id: "container"}]
@@ -28,4 +31,6 @@ Given the map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz012345
 
 ### A hash location history plugin
 
-### A rounded corner polyfill
+### A rounded-corner polyfill
+
+### Parallel, serial, map, and other async helper functions
