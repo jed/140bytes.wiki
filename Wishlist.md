@@ -34,3 +34,5 @@ Given the map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz012345
 ### A rounded-corner polyfill
 
 ### Parallel, serial, map, and other async helper functions
+
+### Animated loading bar/spinner
