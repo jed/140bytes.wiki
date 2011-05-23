@@ -301,6 +301,18 @@ now = +new Date() // before
 now = +new Date   // after
 ```
 
+### Omit the `new` keyword when possible
+
+Some constructors don't actually require the `new` keyword.
+
+```javascript
+r=new Regexp(".",g) // before
+r=Regexp(".",g)     // after
+
+l=new Function("x","console.log(x)") // before
+l=Function("x","console.log(x)")     // after
+```
+
 ### The `return` statement
 
 When returning anything but a variable, there’s no need to use a space after `return`:
