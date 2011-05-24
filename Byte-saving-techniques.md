@@ -214,7 +214,7 @@ html="<a href='"+url+"'>"+text+"</a>" // before
 html=text.link(url)                   // after
 ```
 
-### Use `replace` for powerful string iteration
+### Use `replace` or `.exec` for powerful string iteration
 
 Since the `.replace` method can take a function as its second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
 
