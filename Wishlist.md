@@ -27,7 +27,9 @@ domBuilder(
 
 ### Cross-browser base64 encoder and decoder (140 bytes each)
 
-Given the map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, two implementations that encode and decode base64. Bonus points for proper "=" padding. 
+Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, return the base64 encoding. Bonus points for proper "=" padding. 
+
+Decode: the reverse of the above.
 
 ### A hash location history plugin
 
