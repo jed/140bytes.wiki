@@ -31,6 +31,12 @@ Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQ
 
 Decode: the reverse of the above.
 
+### A chainable DOM utility
+
+The most annoying part about document.createElement, appendChild and friends is that they're not chainable! I suspect that a wrapper that returns "this" a la jquery could be very lightweight indeed.
+
+My real-life use case is bookmarklets, fwiw.
+
 ### A hash location history plugin
 
 ### A rounded-corner polyfill
