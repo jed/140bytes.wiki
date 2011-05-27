@@ -214,7 +214,7 @@ html="<a href='"+url+"'>"+text+"</a>" // before
 html=text.link(url)                   // after
 ```
 
-Strings also several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
+Strings also have several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
 
 ### Use `replace` or `.exec` for powerful string iteration
 
