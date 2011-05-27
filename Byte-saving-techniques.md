@@ -214,6 +214,8 @@ html="<a href='"+url+"'>"+text+"</a>" // before
 html=text.link(url)                   // after
 ```
 
+Strings also several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
+
 ### Use `replace` or `.exec` for powerful string iteration
 
 Since the `.replace` method can take a function as its second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
