@@ -140,9 +140,9 @@ typeof[]  // after
 
 Numbers
 -------
-### Use `~~` and `0|` instead of `Math.floor`
+### Use `~~` and `0|` instead of `Math.floor` for positive numbers
 
-Both of these operator combos will floor numbers (note that since `~` has lower precedence than `|`, they are not identical).
+Both of these operator combos will floor numbers (note that since `~` has lower precedence than `|`, they are not identical). 
 
 ```javascript
 rand10=Math.floor(Math.random()*10) // before
@@ -159,9 +159,9 @@ Math.floor(a / 4) // before
 a >> 2            // after
 ```
 
-### Use `A + 0.5 | 0` instead of `Math.round`
+### Use `A + 0.5 | 0` instead of `Math.round` for positive numbers
 
-It's shorter, but only works for **positive** numbers.
+It's shorter, but only works.
 
 ```javascript
 Math.round(a) // before
