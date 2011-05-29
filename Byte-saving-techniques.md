@@ -149,6 +149,15 @@ rand10=Math.floor(Math.random()*10) // before
 rand10=0|Math.random()*10           // after
 ```
 
+### Use `A + 0.5 >> 0` instead of `Math.ceil`
+
+It's shorter.
+
+```javascript
+Math.ceil(a) // before
+a+.5>>0      // after
+```
+
 ### Use `AeB` format for large denary numbers
 
 This is equivalent to `A*Math.pow(10,B)`.
