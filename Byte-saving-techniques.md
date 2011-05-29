@@ -149,6 +149,16 @@ rand10=Math.floor(Math.random()*10) // before
 rand10=0|Math.random()*10           // after
 ```
 
+If you are flooring a quotient where the divisor is a multiple of 2, a bit-shift-right will perform both operations in one statement:
+
+```javascript
+Math.floor(a / 2) // before
+a >> 1            // after
+
+Math.floor(a / 4) // before
+a >> 2            // after
+```
+
 ### Use `A + 0.5 >> 0` instead of `Math.ceil`
 
 It's shorter.
