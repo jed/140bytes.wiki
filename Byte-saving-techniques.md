@@ -161,7 +161,7 @@ a >> 2            // after
 
 ### Use `A + 0.5 | 0` instead of `Math.round`
 
-It's shorter, but only works for positive numbers.
+It's shorter, but only works for **positive** numbers.
 
 ```javascript
 Math.round(a) // before
