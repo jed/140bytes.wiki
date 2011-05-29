@@ -161,8 +161,6 @@ a >> 2            // after
 
 ### Use `A + 0.5 | 0` instead of `Math.round` for positive numbers
 
-It's shorter, but only works.
-
 ```javascript
 Math.round(a) // before
 a+.5|0        // after
