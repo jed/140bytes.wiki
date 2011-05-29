@@ -159,15 +159,6 @@ Math.floor(a / 4) // before
 a >> 2            // after
 ```
 
-### Use `A + 0.5 | 0` instead of `Math.round`
-
-It's shorter, but only works for positive numbers.
-
-```javascript
-Math.round(a) // before
-a+.5|0        // after
-```
-
 ### Use `AeB` format for large denary numbers
 
 This is equivalent to `A*Math.pow(10,B)`.
