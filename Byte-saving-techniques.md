@@ -283,9 +283,6 @@ While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 r=new RegExp("{"+p+"}","g") // before
 r=eval("/{"+p+"}/g")    // after
 ```
-### Omit RegExp Methods `.exec` and `.test`
-
-Instead of writing `/\d+/.test(a)` or `/\d+/.exec(a)`, you could shorten it to `/\d+/(a)` - and do not hesitate to use $1-$9 when using RegExp.
 
 Booleans
 --------
