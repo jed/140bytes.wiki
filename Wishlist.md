@@ -41,7 +41,7 @@ domBuilder
 ```
 ### Cross-browser base64 encoder and decoder (140 bytes each)
 
-Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, return the base64 encoding. Bonus points for proper "=" padding. [UPDATE] Much progress has been made [here](https://gist.github.com/989006), but it's still not cross-browser due to lack of executable RegExps in IE. Your golf help is needed!
+Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, return the base64 encoding. Bonus points for proper "=" padding. **[UPDATE]** Much progress has been made! The best place to see the latest wizardry is in this [sla.ckers](http://sla.ckers.org/forum/read.php?24,36342) thread.
 
 Decode: the reverse of the above.
 
