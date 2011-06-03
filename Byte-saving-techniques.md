@@ -253,7 +253,7 @@ if(a)if(b)return c // before
 return a&&b&&c     // after
 
 if(!a)a=Infinity // before
-a||(a=Infinity)  // after
+a=a||Infinity    // after
 ```
 
 Arrays
