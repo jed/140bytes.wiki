@@ -244,6 +244,11 @@ for(a="",i=32;i--;)a+=0 // before
 a=Array(33).join(0)     // after
 ```
 
+### Use coercion to test for String format
+
+Instead of using `typeof x=='string'`, you can use `''+x===x`.
+
+
 Conditionals
 ------------
 ### Use `&&` and `||` where possible
