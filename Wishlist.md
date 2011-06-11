@@ -39,11 +39,6 @@ domBuilder
     ()
   ()
 ```
-### Cross-browser base64 encoder and decoder (140 bytes each)
-
-Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, return the base64 encoding. Bonus points for proper "=" padding. **[UPDATE]** Much progress has been made! The best place to see the latest wizardry is in this [sla.ckers](http://sla.ckers.org/forum/read.php?24,36342) thread.
-
-Decode: the reverse of the above.
 
 ### A chainable DOM utility
 
@@ -60,3 +55,14 @@ My real-life use case is bookmarklets, fwiw.
 ### Animated loading bar/spinner
 
 Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
+
+Granted
+=======
+
+The following have been successfully golfed under 140 bytes.
+
+### Cross-browser base64 encoder and decoder (140 bytes each)
+
+Encode: a function that takes the string input and map string `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`, return the base64 encoding. Bonus points for proper "=" padding. Accomplished [here](https://gist.github.com/999166), with most of the golfing action in this [sla.ckers](http://sla.ckers.org/forum/read.php?24,36342) thread.
+
+Decode: the reverse of the above. Accomplished [here](https://gist.github.com/1020396).
