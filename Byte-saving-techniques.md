@@ -231,6 +231,10 @@ html="<a href='"+url+"'>"+text+"</a>" // before
 html=text.link(url)                   // after
 ```
 
+### Use `.search` instead of `.indexOf`
+
+First, because this RegExp implicite is 1 byte shorter, but you get the added value of coercion of undefined to /undefined/ instead of '' being matched at position zero. This is used in @atk's [base64decoder] (https://gist.github.com/1020396) function.
+
 Strings also have several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
 
 ### Use `replace` or `.exec` for powerful string iteration
