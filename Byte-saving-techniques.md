@@ -28,6 +28,12 @@ arguments.length>1||(cb=alert) // before
 1 in arguments||(cb=alert)     // after
 ```
 
+If only truthy arguments are of interest, you can even boil that down to
+
+```javascript
+arguments[0]&&(cb=alert)       // works only if arguments[0] coerces to true
+```
+
 Variables
 ---------
 ### Use placeholder arguments instead of `var`
