@@ -52,7 +52,7 @@ My real-life use case is bookmarklets, fwiw.
 
 * Array.isArray
 * Array.prototype.forEach
-* Array.prototype.map => *[DONE](https://gist.github.com/1031568)*
+* Array.prototype.map => **[DONE](https://gist.github.com/1031568)**
 * Array.prototype.filter
 * Array.prototype.every
 * Array.prototype.some
