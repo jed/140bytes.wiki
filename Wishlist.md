@@ -50,6 +50,8 @@ My real-life use case is bookmarklets, fwiw.
 
 ### ES5 polyfills
 
+*__Note:__ See [kriskowal/es5-shim](https://github.com/kriskowal/es5-shim/blob/master/es5-shim.js) for conformant implementations, some of which are already <= 140 bytes.*
+
 * Array.isArray
 * Array.prototype.forEach
 * Array.prototype.map => **[DONE](https://gist.github.com/1031568)**
