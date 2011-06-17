@@ -48,6 +48,26 @@ My real-life use case is bookmarklets, fwiw.
 
 ### A hash location history plugin
 
+### ES5 polyfills
+
+* Array.isArray
+* Array.prototype.forEach
+* Array.prototype.map => *[DONE](https://gist.github.com/1031568)*
+* Array.prototype.filter
+* Array.prototype.every
+* Array.prototype.some
+* Array.prototype.reduce
+* Array.prototype.reduceRight
+* Array.prototype.indexOf
+* Array.prototype.lastIndexOf
+* Object.keys
+* Date.now
+* Date.parse (for ISO parsing)
+* Date.prototype.toISOString
+* Date.prototype.toJSON
+* Function.prototype.bind
+* String.prototype.trim
+
 ### A rounded-corner polyfill
 
 ### Parallel, serial, map, and other async helper functions
