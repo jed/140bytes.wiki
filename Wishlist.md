@@ -55,14 +55,14 @@ My real-life use case is bookmarklets, fwiw.
 * Array.isArray
 * Array.prototype.forEach
 * Array.prototype.map => **[DONE](https://gist.github.com/1031568)**
-* Array.prototype.filter
+* Array.prototype.filter => **[DONE](https://gist.github.com/1031656)**
 * Array.prototype.every
 * Array.prototype.some
 * Array.prototype.reduce
 * Array.prototype.reduceRight
-* Array.prototype.indexOf
-* Array.prototype.lastIndexOf
-* Object.keys
+* Array.prototype.indexOf => **[DONE](https://gist.github.com/1034425)**
+* Array.prototype.lastIndexOf => **[DONE](https://gist.github.com/1034458)**
+* Object.keys => **[DONE](https://gist.github.com/1034464)**
 * Date.now
 * Date.parse (for ISO parsing)
 * Date.prototype.toISOString
