@@ -205,7 +205,7 @@ When comparing numbers, it's often shorter to munge the value to 0 first.
 
 ```javascript
 a==1||console.log("not one") // before
-~-a||console.log("not one")  // after
+~-a&&console.log("not one")  // after
 ```
 
 ### Use `~` to coerce any non-number to -1,
