@@ -68,7 +68,9 @@ My real-life use case is bookmarklets, fwiw.
 * Date.prototype.toISOString
 * Date.prototype.toJSON
 * Function.prototype.bind
-* String.prototype.trim
+* String.prototype.trim => **[DONE](https://gist.github.com/1035982)**
+* String.prototype.trimLeft => **[DONE](https://gist.github.com/1036520)**
+* String.prototype.trimRight => **[DONE](https://gist.github.com/1036520)**
 
 ### A rounded-corner polyfill
 
