@@ -53,7 +53,7 @@ My real-life use case is bookmarklets, fwiw.
 *__Note:__ See [kriskowal/es5-shim](https://github.com/kriskowal/es5-shim/blob/master/es5-shim.js) for conformant implementations, some of which are already <= 140 bytes.*
 
 * Array.isArray => **[DONE](https://gist.github.com/1034882)**
-* Array.prototype.forEach
+* Array.prototype.forEach => **[DONE](https://gist.github.com/1037625)**
 * Array.prototype.map => **[DONE](https://gist.github.com/1031568)**
 * Array.prototype.filter => **[DONE](https://gist.github.com/1031656)**
 * Array.prototype.every => **[DONE](https://gist.github.com/1037201)**
