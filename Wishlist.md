@@ -57,8 +57,8 @@ My real-life use case is bookmarklets, fwiw.
 * Array.prototype.map => **[DONE](https://gist.github.com/1031568)**
 * Array.prototype.filter => **[DONE](https://gist.github.com/1031656)**
 * Array.prototype.every => **[DONE](https://gist.github.com/1037201)**
-* Array.prototype.some
-* Array.prototype.reduce
+* Array.prototype.some => **[DONE](https://gist.github.com/1042874)**
+* Array.prototype.reduce => **[DONE](https://gist.github.com/1043790)**
 * Array.prototype.reduceRight
 * Array.prototype.indexOf => **[DONE](https://gist.github.com/1034425)**
 * Array.prototype.lastIndexOf => **[DONE](https://gist.github.com/1034458)**
