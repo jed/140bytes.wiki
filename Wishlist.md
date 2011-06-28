@@ -24,22 +24,6 @@ domBuilder(
 )
 ```
 
-```javascript
-domBuilder
-  (/HTML/)
-    (/HEAD/)
-      (/TITLE/)
-        ("Wouldn't this be cool?")
-      ()
-    ()
-    (/BODY/)
-      (/DIV/, {id: "container"})
-        ("Hello, world")
-      ()
-    ()
-  ()
-```
-
 ### A chainable DOM utility
 
 The most annoying part about document.createElement, appendChild and friends is that they're not chainable! I suspect that a wrapper that returns "this" a la jquery could be very lightweight indeed.
@@ -79,6 +63,15 @@ My real-life use case is bookmarklets, fwiw.
 ### Animated loading bar/spinner
 
 Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
+
+### URL Path Parsing
+
+A function that fetches named (or keyed) path values from the current URL for use in routing now that we can use history push states.
+
+```javascript
+var page = uriPath(2); // example.com/path/value/34
+var page = uriPath('page'); // example.com/key/value/page/34
+```
 
 Granted
 =======
