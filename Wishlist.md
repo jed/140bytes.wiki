@@ -43,13 +43,13 @@ My real-life use case is bookmarklets, fwiw.
 * Array.prototype.every => **[DONE](https://gist.github.com/1037201)**
 * Array.prototype.some => **[DONE](https://gist.github.com/1042874)**
 * Array.prototype.reduce => **[DONE](https://gist.github.com/1043790)**
-* Array.prototype.reduceRight
+* Array.prototype.reduceRight **[IN PROGRESS](https://gist.github.com/1046891)**
 * Array.prototype.indexOf => **[DONE](https://gist.github.com/1034425)**
 * Array.prototype.lastIndexOf => **[DONE](https://gist.github.com/1034458)**
 * Object.keys => **[DONE](https://gist.github.com/1034464)**
 * Date.now => **[DONE](https://gist.github.com/1035932)**
 * Date.parse (for ISO parsing)
-* Date.prototype.toISOString
+* Date.prototype.toISOString => **[DONE](https://gist.github.com/1044533)**
 * Date.prototype.toJSON
 * Function.prototype.bind
 * String.prototype.trim => **[DONE](https://gist.github.com/1035982)**
