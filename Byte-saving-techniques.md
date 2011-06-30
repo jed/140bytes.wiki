@@ -108,7 +108,14 @@ for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 
 ```javascript
 a=[];for(b in window)a.push(window[b]) // before
-a=[];i=0;for(a[i++]in window);        // after
+a=[];i=0;for(a[i++]in window);        // after　　!!Mistake!!
+
+var obj = {a:1, b:2, c:3, d:4, e:5};
+a=[];for(b in obj)a.push(obj[b])
+// [1, 2, 3, 4, 5]
+
+a=[];i=0;for(a[i++]in obj);
+// ["a", "b", "c", "d", "e"]
 ```
 
 Operators
