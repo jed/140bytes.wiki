@@ -107,8 +107,8 @@ for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 ### Use `for..in` with assignment to get the keys of an object
 
 ```javascript
-a=[];for(b in window)a.push(b)        // before
-a=[];i=0;for(a[i++]in window);        // after　　
+a=[];for(b in window)a.push(window[b]) // before
+a=[];i=0;for(a[i++]in window);        // after
 ```
 
 Operators
