@@ -48,10 +48,10 @@ My real-life use case is bookmarklets, fwiw.
 * Array.prototype.lastIndexOf => **[DONE](https://gist.github.com/1034458)**
 * Object.keys => **[DONE](https://gist.github.com/1034464)**
 * Date.now => **[DONE](https://gist.github.com/1035932)**
-* Date.parse (for ISO parsing)
+* Date.parse (for ISO parsing) => **[IN PROGRESS](https://gist.github.com/1053863)**
 * Date.prototype.toISOString => **[DONE](https://gist.github.com/1044533)**
 * Date.prototype.toJSON
-* Function.prototype.bind
+* Function.prototype.bind => **[IN PROGRESS](https://gist.github.com/1039813)**
 * String.prototype.trim => **[DONE](https://gist.github.com/1035982)**
 * String.prototype.trimLeft => **[DONE](https://gist.github.com/1036520)**
 * String.prototype.trimRight => **[DONE](https://gist.github.com/1036520)**
