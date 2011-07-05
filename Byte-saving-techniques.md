@@ -111,6 +111,8 @@ a=[];for(b in window)a.push(window[b]) // before
 a=[];i=0;for(a[i++]in window);        // after
 ```
 
+Coercion Hint: you can coerce the counter from an array: `i=a=[];for(a[i++]in window);`
+
 Operators
 ---------
 ### Understand operator precedence
