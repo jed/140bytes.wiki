@@ -113,6 +113,15 @@ a=[];i=0;for(a[i++]in window);        // after
 
 Coercion Hint: you can coerce the counter from an array: `i=a=[];for(a[i++]in window);`
 
+### Use reverse loops where possible
+
+If an array can be iterated reversely, it may save some bytes:
+
+```javascript
+for(a=0;a<x.length;a++)...     // before
+for(a=x.length;a--;)...        // after
+```
+
 Operators
 ---------
 ### Understand operator precedence
