@@ -219,6 +219,15 @@ i=i||0;i++ // before
 i=-~i      // after
 ```
 
+### Use coercion to check for type number
+
+1*i will coerce i to a Number or NaN - so if it is anything else but a Number, this will turn false - **Warning:** if someone goes really crazy on the prototypes, this will probably fail.
+
+```javascript
+if(typeof i=='number')... // before
+if(1*i===i)...            // after
+```
+
 Strings
 -------
 ### Split using 0
