@@ -319,6 +319,15 @@ r=new RegExp("{"+p+"}","g") // before
 r=eval("/{"+p+"}/g")    // after
 ```
 
+### `eval` around String.replace() instead of callback
+
+If a callback is used to achieve a certain effect on the output, one can use replace to build the expression that achieves the same effect and evaluate it (the more complicated the matches are, the less this will help):
+
+```javascript
+x.replace(/./,function(c){m=m+c.charCodeAt(0)&255})  // before
+eval(x.replace(/./,'m=m+"$&".charCodeAt(0)&255;'))   // after
+```
+
 Booleans
 --------
 ### Use `!` to create booleans
