@@ -95,8 +95,6 @@ i=10;while(i--){...} // before
 for(i=10;i--;){...}  // after
 ```
 
-FYI, the second argument to a for-loop can be omitted, too - it will only stop the loop if it returns anything false-y at all.
-
 ### Use index presence to iterate arrays of truthy items
 
 When iterating over an array of objects that you know are truthy, short circuit on object presence to save bytes.
