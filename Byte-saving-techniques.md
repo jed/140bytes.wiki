@@ -307,6 +307,10 @@ Array elision can be used in some cases to save bytes. See @jed's [router](https
 [2,undefined,undefined] // before length is 3
 [2,,]                   // after length is 2
 ```
+### Use coercion to do `.join(',')`
+
+You can use `''+array` instead of `array.join(',')` since the default separator of arrays is ",".
+
 
 Regular Expressions
 -------------------
