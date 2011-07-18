@@ -310,7 +310,7 @@ Array elision can be used in some cases to save bytes. See @jed's [router](https
 
 You can use `''+array` instead of `array.join(',')` since the default separator of arrays is ",".
 
-Warning: this will only work if the contents of the Array are true-ish (except false) and consist of Strings, Numbers or Booleans, Objects and Arrays within arrays may lead to unwanted results:
+Warning: this will only work if the contents of the Array are true-ish (except false) and consist of Strings (will not be quoted!), Numbers or Booleans, Objects and Arrays within arrays may lead to unwanted results:
 
 ````javascript
 ''+[1,true,false,{x:1},0,'',2,['test',2]]
