@@ -239,6 +239,13 @@ if(typeof i=='number')... // before
 if(+i===i)...            // after
 ```
 
+### Use `^` to check if numbers are not equal
+
+```javascript
+if(a!=123) // before
+if(a^123) // after
+```
+
 Strings
 -------
 ### Split using 0
