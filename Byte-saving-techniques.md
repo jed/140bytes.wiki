@@ -77,6 +77,12 @@ var a=1,b=2;a=[b,b=a][0]  // after
 
 JavaScript coercion is a blessing and a curse, but sometimes it can be very useful. @jed's [pubsub](https://gist.github.com/976046) function decrements a negative variable, and then concatenates the results with a string, resulting in a string like `someString-123`, which is exploited later by using the hyphen as a split token to return the original string.
 
+
+### Choose small data format
+
+Required data will often be represented as Array or Object. In many cases, these byte-hungry formats can be replaced by strings. The [Date.parse polyfill](https://gist.github.com/1053863) shows a great example of a conversion table that'd usually be an Object.
+
+
 Loops
 -----
 ### Omit loop bodies
@@ -245,6 +251,11 @@ if(+i===i)...            // after
 if(a!=123) // before
 if(a^123) // after
 ```
+
+### Use number base for character to number conversion
+
+`parseInt(n, 36)` is not only a very small character to number conversion, it also has the added value of being case-insensitive, which may save a `.toLowerCase()`, like in [subzey's parseRoman function](https://gist.github.com/1040240).
+
 
 Strings
 -------
