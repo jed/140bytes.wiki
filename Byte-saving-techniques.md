@@ -452,7 +452,7 @@ a=[x=this].slice.call(arguments,1);
 Deliberate false positives
 --------------------------
 
-Testing for type Object and similar can often not easily be reduced in size. In some cases a test that deliberately fails in known circumstances may be a solution, as it was in [tsaniel's JSON stringyfy](https://gist.github.com/1087317).
+In many cases, the robustness of JavaScript can be exploited to golf away some bytes. Testing for type Object and similar can often not easily be reduced in size. In some cases a test that deliberately fails in known circumstances may be a solution, as it was in [tsaniel's JSON stringify](https://gist.github.com/1087317).
 
 
 APIs
