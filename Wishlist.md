@@ -73,6 +73,8 @@ var page = uriPath(2); // example.com/path/value/34
 var page = uriPath('page'); // example.com/key/value/page/34
 ```
 
+[DONE](https://gist.github.com/1114620)
+
 Granted
 =======
 
