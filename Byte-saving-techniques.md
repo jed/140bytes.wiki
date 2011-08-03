@@ -34,6 +34,15 @@ If only truthy arguments are of interest, you can even boil that down to
 arguments[0]&&(cb=alert)       // works only if arguments[0] coerces to true
 ```
 
+### Embed functionality within arguments
+
+Save delimiters by processing stuff within (unused) arguments
+
+```javascript
+a=b<<1+a;x(a,1); // before
+x(a=b<<1+a,1);   // after
+```
+
 Variables
 ---------
 ### Use placeholder arguments instead of `var`
