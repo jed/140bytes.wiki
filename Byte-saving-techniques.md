@@ -130,6 +130,14 @@ for(a=0;a<x.length;a++)...     // before
 for(a=x.length;a--;)...        // after
 ```
 
+### Use both `for` body and counting expression for multiple operations
+
+```javascript
+for(i=3;i--;foo(),bar());   // before
+for(i=3;i--;)foo(),bar();   // before
+for(i=3;i--;bar())foo();    // after
+```
+
 Operators
 ---------
 ### Understand operator precedence
