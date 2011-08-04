@@ -60,6 +60,10 @@ My real-life use case is bookmarklets, fwiw.
 
 ### Parallel, serial, map, and other async helper functions
 
+### Background Baseline Grid
+
+A baseline grid enabler for use when developing CSS styles and conforming to a vertical rhythm.
+
 ### Animated loading bar/spinner
 
 Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
