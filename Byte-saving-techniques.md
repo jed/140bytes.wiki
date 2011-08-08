@@ -361,8 +361,10 @@ While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 ### `eval` for a regexp literal can be shorter than `RegExp()`
 
 ```javascript
-r=new RegExp("{"+p+"}","g") // before
-r=eval("/{"+p+"}/g")    // after
+// we escape the first curly bracket so if `p` is a number it won't be
+// interpreted as an invalid repetition operator.
+r=new RegExp("\\{"+p+"}","g") // before
+r=eval("/\\{"+p+"}/g")    // after
 ```
 
 ### `eval` around String.replace() instead of callback
