@@ -96,6 +96,9 @@ Required data will often be represented as Array or Object. In many cases, these
 
 Sometimes we need to toggle between true and false, and `^=1` makes it easy. It only requires a variable which uses as placeholder.
 See [The Comeback of the BLINK-Tag](https://gist.github.com/1175365) example.
+
+*Question from @michaelficarra: how is this any more useful than the obvious `a=!a`?*
+
 Loops
 -----
 ### Omit loop bodies
