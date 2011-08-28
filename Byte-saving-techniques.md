@@ -92,13 +92,6 @@ JavaScript coercion is a blessing and a curse, but sometimes it can be very usef
 Required data will often be represented as Array or Object. In many cases, these byte-hungry formats can be replaced by strings. The [Date.parse polyfill](https://gist.github.com/1053863) shows a great example of a conversion table that'd usually be an Object.
 
 
-### Toggle between true and false with `^=1`
-
-Sometimes we need to toggle between true and false, and `^=1` makes it easy. It only requires a variable which uses as placeholder.
-See [The Comeback of the BLINK-Tag](https://gist.github.com/1175365) example.
-
-*Question from @michaelficarra: how is this any more useful than the obvious `a=!a`?*
-
 Loops
 -----
 ### Omit loop bodies
