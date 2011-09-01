@@ -490,3 +490,4 @@ Other resources
 * [Suggested Closure Compiler optimizations](http://code.google.com/p/closure-compiler/issues/detail?id=36)
 * [Angus Croll](http://www.twitter.com/angusTweets)'s [blog](http://javascriptweblog.wordpress.com/)
 * [Aivo Paas](http://www.twitter.com/aivopaas)'s [jscrush](http://iteral.com/jscrush/)
+* [Cody Brocious](http://www.twitter.com/aivopaas)'s post on [superpacking JS demos](http://daeken.com/superpacking-js-demos)
