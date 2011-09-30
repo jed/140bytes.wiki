@@ -124,8 +124,8 @@ for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 ### Use `for..in` with assignment to get the keys of an object
 
 ```javascript
-a=[];for(b in window)a.push(window[b]) // before
-a=[];i=0;for(a[i++]in window);        // after
+a=[];i=0;for(b in window)a[i++]=b // before
+a=[];i=0;for(a[i++]in window)     // after
 ```
 
 Coercion Hint: you can coerce the counter from an array: `i=a=[];for(a[i++]in window);`
