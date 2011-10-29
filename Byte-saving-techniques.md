@@ -354,6 +354,14 @@ Warning: this will only work if the contents of the Array are true-ish (except f
 // "1,true,false,[object Object],0,,2,test,2"
 ```
 
+### String coercion with array literal ```[]```
+
+```
+''+1e3+3e7 // before
+[1e3]+3e7  // after
+```
+See @jed's [UUID](https://gist.github.com/982883) function.
+
 Regular Expressions
 -------------------
 ### Denormalize to shorten
