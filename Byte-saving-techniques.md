@@ -300,6 +300,8 @@ First, because this RegExp implicite is 1 byte shorter, but you get the added va
 
 Strings also have several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
 
+**Warning:** This will fail when you search with an invalid regular expression. For example, ```'.'``` as ```/./``` matches any character, ```'+'``` as /+/ goes error. So you'd better ensure what the value is.
+
 ### Use `replace` or `.exec` for powerful string iteration
 
 Since the `.replace` method can take a function as its second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
