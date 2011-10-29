@@ -343,6 +343,23 @@ Array elision can be used in some cases to save bytes. See @jed's [router](https
 [2,undefined,undefined] // before length is 3
 [2,,]                   // after length is 2
 ```
+
+You may notice that the ```undefined``` turns empty. In fact, when we coerce an array into a string, the ```undefined``` turns to empty string. See one exploitation from @aemkei's [Digital Segment Display](https://gist.github.com/1272408)
+
+```
+b="";b+=x // before
+b=[b]+x   // after
+// Bonus: b=x+[b] uses same bytes as b=[b]+x, while b="";b=x+b uses one more byte over b="";b+=x.
+```
+
+Another exploitation is also useful:
+
+```
+((b=[1,2][a])?b:'') // before
+[[1,2][a]]          // after
+```
+
+
 ### Use coercion to do `.join(',')`
 
 You can use `''+array` instead of `array.join(',')` since the default separator of arrays is ",".
