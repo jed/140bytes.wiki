@@ -4,10 +4,10 @@ Wishlist
 This is a list of useful things that should be implementable in 140 bytes. Help out and try your hand at one!
 
 ###  A poker chance calculator
-Poker chance calculator for four players while all cards are on river in less than 140 bytes. Function should returns an array of chance of player one to four. Function can get player hands like this
+Poker chance calculator for four players while three cards are on river in less than 140 bytes. Function should returns an array of chance of player one to four. Function can get player hands like this
 
 ```javascript
-function pokerChanceCalc(p1a, p1b, p2a, p2b, p3a, p3b, p4a, p4b, r1, r2, r3, r4, r5){
+function pokerChanceCalc(p1a, p1b, p2a, p2b, p3a, p3b, p4a, p4b, r1, r2, r3){
   //magic
   return [p1chance, p2chance, p3chance, p4chance];
 }
