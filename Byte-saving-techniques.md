@@ -287,6 +287,10 @@ if(a^123) // after
 
 Strings
 -------
+### Prefer `substr` over `substring`
+
+Prefer `substr(start,length)` over `substring(start,stop)`. Omit the second parameter to fetch everything to the end of the string. Do not use negative positions. It may be shorter (e.g. `s.substr(-n)` fetches the last _n_ characters) but does not work in Internet Explorer.
+
 ### Split using 0
 
 Save two bytes by using a number as a delimiter in a string to be split, as seen in @jed's [timeAgo](https://gist.github.com/965606) function.
@@ -342,6 +346,13 @@ a=a||Infinity    // after
 
 Arrays
 ------
+### Use `split('')` to create character arrays
+
+```javascript
+a=['a','b','c','d'] // before
+a='abcd'.split('')  // after
+```
+
 ### Use elision
 
 Array elision can be used in some cases to save bytes. See @jed's [router](https://gist.github.com/964605) API for a real-world example.
@@ -369,7 +380,6 @@ Another exploitation is also useful:
 ((b=[1,2][a])?b:'') // before
 [[1,2][a]]          // after
 ```
-
 
 ### Use coercion to do `.join(',')`
 
@@ -427,6 +437,14 @@ Booleans
 
 Functions
 ---------
+### Shorten function names
+
+Assign prototype functions to short variables. This may also be faster in more complex cases.
+```javascript
+a=Math.random(),b=Math.random() // before
+r=Math.random;a=r(),b=r()       // after
+```
+
 ### Use named functions for recursion
 
 Recursion is often more terse than looping, because it offloads bookkeeping to the stack. This is used in @jed's [walk](https://gist.github.com/964769) function.
