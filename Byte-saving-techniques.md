@@ -399,11 +399,27 @@ See @jed's [UUID](https://gist.github.com/982883) function.
 
 Regular Expressions
 -------------------
+### Use shortcuts
+
+`\d` is short for `[0-9]` and `\w` is short for `[A-Z_a-z0-9_]`. `\s` matches whitespace. Upper case shortcuts are inverted, e.g. `\D` matches non-digits. You can use these shortcuts inside character classes, e.g. `[\dA-F]` matches hex characters.
+
+`\b` does not match a character but a word boundary where a word and a non-word character met (or vice versa). `\B` matches everywhere except at word boundaries.
+
+`/a|b/` is the same as `/(a|b)/`.
+
+Sometimes it's shorter to use `<.*?>` (ungreedy matching) instead of `<[^>]*>` to match (for example) an HTML tag. But this may also change the runtime and behavior of the regular expression in rare cases.
+
 ### Denormalize to shorten
 
 While `/\d{2}/` looks smarter, `/\d\d/` is shorter.
 
-### `eval` for a regexp literal can be shorter than `RegExp()`
+### Don't escape
+
+In many cases almost no escaping (with `\`) is needed even if you are using characters that have a meaning in regular expressions. For example, `[[\]-]` is a character class with the three characters `[`, `]` (this needs to be escaped) and `-` (no need to escape this if it's the last character in the class).
+
+### `eval()` for a regexp literal can be shorter than `RegExp()`
+
+Prefer `/\d/g` over `new RegExp('\\d','g')` if possible. If you need to build a regular expression at runtime, consider using `eval()`.
 
 ```javascript
 // we escape the first curly bracket so if `p` is a number it won't be
@@ -412,7 +428,7 @@ r=new RegExp("\\\\{"+p+"}","g") // before
 r=eval("/\\\\{"+p+"}/g")    // after
 ```
 
-### `eval` around String.replace() instead of callback
+### `eval()` around String.replace() instead of callback
 
 If a callback is used to achieve a certain effect on the output, one can use replace to build the expression that achieves the same effect and evaluate it (the more complicated the matches are, the less this will help):
 
