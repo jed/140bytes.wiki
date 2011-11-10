@@ -289,7 +289,11 @@ Strings
 -------
 ### Prefer `substr` over `substring`
 
-Prefer `substr(start,length)` over `substring(start,stop)`. Omit the second parameter to fetch everything to the end of the string. Do not use negative positions. It may be shorter (e.g. `s.substr(-n)` fetches the last _n_ characters) but does not work in Internet Explorer.
+Prefer `substr(start,length)` over `substring(start,stop)`. Omit the second parameter to fetch everything to the end of the string. Do not use negative positions. It may be shorter (e.g. `s.substr(-n)` fetches the last _n_ characters) but does not work in Internet Explorer (including version 9).
+
+### Split using `''`
+
+Use `s.split('')` to create a character array from a string. Unfortunately you can not use `s[i]` to access the characters in the string. This does not work in Internet Explorer (including version 9).
 
 ### Split using 0
 
@@ -346,13 +350,6 @@ a=a||Infinity    // after
 
 Arrays
 ------
-### Use `split('')` to create character arrays
-
-```javascript
-a=['a','b','c','d'] // before
-a='abcd'.split('')  // after
-```
-
 ### Use elision
 
 Array elision can be used in some cases to save bytes. See @jed's [router](https://gist.github.com/964605) API for a real-world example.
