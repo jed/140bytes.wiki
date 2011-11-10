@@ -313,11 +313,11 @@ html="<a href='"+url+"'>"+text+"</a>" // before
 html=text.link(url)                   // after
 ```
 
+Strings also have several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
+
 ### Use `.search` instead of `.indexOf`
 
 First, because this RegExp implicite is 1 byte shorter, but you get the added value of coercion of undefined to /undefined/ instead of '' being matched at position zero. This is used in @atk's [base64decoder] (https://gist.github.com/1020396) function.
-
-Strings also have several other methods related to HTML, as documented [here](http://www.hunlock.com/blogs/The_Complete_Javascript_Strings_Reference#quickIDX6).
 
 **Warning:** This will fail when you search with an invalid regular expression. For example, ```'.'``` as ```/./``` matches any character, ```'+'``` as /+/ goes error. So you'd better ensure what the value is.
 
@@ -346,6 +346,9 @@ return a&&b&&c     // after
 
 if(!a)a=Infinity // before
 a=a||Infinity    // after
+
+if(a>1)a=1 // before
+a=a>1||a   // after
 ```
 
 Arrays
