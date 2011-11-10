@@ -346,9 +346,6 @@ return a&&b&&c     // after
 
 if(!a)a=Infinity // before
 a=a||Infinity    // after
-
-if(a>1)a=1 // before
-a=a>1||a   // after
 ```
 
 Arrays
