@@ -264,15 +264,6 @@ i=i||0;i++ // before
 i=-~i      // after
 ```
 
-### Use coercion to check for type number
-
-+i will coerce i to a Number or NaN - so if it is anything else but a Number, this will turn false - **Warning:** if someone goes really crazy on the prototypes, this will probably fail.
-
-```javascript
-if(typeof i=='number')... // before
-if(+i===i)...            // after
-```
-
 ### Use `^` to check if numbers are not equal
 
 ```javascript
@@ -332,10 +323,6 @@ for(a="",i=32;i--;)a+=0 // before
 a=Array(33).join(0)     // after
 ```
 
-### Use coercion to test for String format
-
-Instead of using `typeof x=='string'`, you can use `''+x===x`.
-
 Conditionals
 ------------
 ### Use `&&` and `||` where possible
@@ -347,6 +334,18 @@ return a&&b&&c     // after
 if(!a)a=Infinity // before
 a=a||Infinity    // after
 ```
+
+### Use coercion to test for types
+
+Instead of using `typeof x=='string'`, you can use `''+x===x`.
+
+Instead of using `typeof x=='number'`, you can use `+x===x`. `+x` will coerce x to a number or NaN, so if it is anything else but a number, this will turn false. **Warning:** If someone goes really crazy on the prototypes, this will probably fail.
+
+Instead of using `typeof x=='function'`, you can use `/^f/.test(typeof x)` as in @tkissing's [template engine](https://gist.github.com/1347239).
+
+### Deliberate false positives
+
+Instead of `typeof` you can sometimes use `x&&x.call` to test for a function or `x&&x.map` to test for an Array as in @tsaniel's [JSON stringify](https://gist.github.com/1087317). **Warning:** This will lead to wrong results if an object contains a `call` or `map` property or method.
 
 Arrays
 ------
@@ -403,11 +402,13 @@ Regular Expressions
 
 `\d` is short for `[0-9]` and `\w` is short for `[A-Z_a-z0-9_]`. `\s` matches whitespace. Upper case shortcuts are inverted, e.g. `\D` matches non-digits. You can use these shortcuts inside character classes, e.g. `[\dA-F]` matches hex characters.
 
-`\b` does not match a character but a word boundary where a word and a non-word character met (or vice versa). `\B` matches everywhere except at word boundaries.
+`\b` does not match a character but a word boundary where a word and a non-word character met (or vice versa). `\B` matches everywhere except at word boundaries. Some other shortcuts do _not_ work, e.g. `\Q...\E`. For a full list check the ECMA column in the [Regular Expression Flavor Comparison](http://www.regular-expressions.info/refflavors.html).
 
 `/a|b/` is the same as `/(a|b)/`.
 
 Sometimes it's shorter to use `<.*?>` (ungreedy matching) instead of `<[^>]*>` to match (for example) an HTML tag. But this may also change the runtime and behavior of the regular expression in rare cases.
+
+In the replacement string, `$&` refers to the entire match and ``$` `` and `$'` refer to everything before and after the match, so `/(x)/,'$1'` can be replaced with `/x/,'$&'`.
 
 ### Denormalize to shorten
 
@@ -535,13 +536,6 @@ Only use `;` where necessary. Encapsulate in other statements if possible, e.g.
 x=this;a=[].slice.call(arguments,1);
 a=[x=this].slice.call(arguments,1);
 ```
-
-
-Deliberate false positives
---------------------------
-
-In many cases, the robustness of JavaScript can be exploited to golf away some bytes. Testing for type Object and similar can often not easily be reduced in size. In some cases a test that deliberately fails in known circumstances may be a solution, as it was in [tsaniel's JSON stringify](https://gist.github.com/1087317).
-
 
 APIs
 ----
