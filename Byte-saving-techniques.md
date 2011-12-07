@@ -246,6 +246,15 @@ It’s shorter. Besides, division by zero gets you free internet points.
 [1/0,-1/0]           // after
 ```
 
+### Use division instead of `isFinite()`
+
+Division of 1 by any finite number results nonzero "truthy" value.
+
+```javascript
+if(isFinite(a)) // before
+if(1/a)         // after
+```
+
 ### Exploit the "falsiness" of 0
 
 When comparing numbers, it's often shorter to munge the value to 0 first.
