@@ -48,11 +48,11 @@ x(a=b<<1+a,1);   // after
 There are some functions which take no argument, and obviously you can reuse the parentheses when calling them. See @snowlord's [RPN](https://gist.github.com/1276436) function.
 
 ```
-(a=b.pop(),b.pop())+c+a) // before
-(b.pop(a=b.pop())+c+a))  // after
+((a=b.pop(),b.pop())+c+a) // before
+((b.pop(a=b.pop())+c+a))  // after
 ```
 
-If you don't sure if a function really takes no argument, see if its ```.length``` is 0.
+If you're not sure if a function really takes no argument, see if its ```.length``` is 0.
 
 Variables
 ---------
@@ -180,7 +180,8 @@ with(document){open();write("hello");close()}
 with(document)open(),write("hello"),close()
 ```
 
-### Use `[]._` instead of `void 0`, instead of `undefined` (`""._`, `1.._` and `0[0]` also work, but [are slower](http://jsperf.com/undefineds))
+### Use `[]._` instead of `undefined`
+`""._`, `1.._` and `0[0]` also work, but [are slower](http://jsperf.com/undefineds). `void 0` is faster than `undefined` but longer.
 
 ### Remove unnecessary space after an operator
 
@@ -205,11 +206,11 @@ rand10=0|Math.random()*10           // after
 If you are flooring a quotient where the divisor is a multiple of 2, a bit-shift-right will perform both operations in one statement:
 
 ```javascript
-Math.floor(a / 2) // before
-a >> 1            // after
+Math.floor(a/2) // before
+a>>1            // after
 
 Math.floor(a / 4) // before
-a >> 2            // after
+a>>2            // after
 ```
 
 ### Use `A + 0.5 | 0` instead of `Math.round` for positive numbers
@@ -317,9 +318,9 @@ Strings also have several other methods related to HTML, as documented [here](ht
 
 ### Use `.search` instead of `.indexOf`
 
-First, because this RegExp implicite is 1 byte shorter, but you get the added value of coercion of undefined to /undefined/ instead of '' being matched at position zero. This is used in @atk's [base64decoder] (https://gist.github.com/1020396) function.
+First, because this RegExp implicit is 1 byte shorter, but you get the added value of coercion of undefined to /undefined/ instead of '' being matched at position zero. This is used in @atk's [base64decoder] (https://gist.github.com/1020396) function.
 
-**Warning:** This will fail when you search with an invalid regular expression. For example, ```'.'``` as ```/./``` matches any character, ```'+'``` as /+/ goes error. So you'd better ensure what the value is.
+**Warning:** This will fail when you search with an invalid regular expression. For example, ```'.'``` as ```/./``` matches any character, ```'+'``` as /+/ gives an error so you'd want to ensure you know what the value is.
 
 ### Use `replace` or `.exec` for powerful string iteration
 
