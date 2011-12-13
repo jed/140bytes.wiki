@@ -52,7 +52,7 @@ There are some functions which take no argument, and obviously you can reuse the
 ((b.pop(a=b.pop())+c+a))  // after
 ```
 
-If you're not sure if a function really takes no argument, see if its ```.length``` is 0.
+If you're not sure if a function really takes no arguments, see if its ```.length``` is 0.
 
 Variables
 ---------
@@ -181,11 +181,11 @@ with(document)open(),write("hello"),close()
 ```
 
 ### Use `[]._` instead of `undefined`
-`""._`, `1.._` and `0[0]` also work, but [are slower](http://jsperf.com/undefineds). `void 0` is faster than `undefined` but longer.
+`""._`, `1.._` and `0[0]` also work, but [are slower](http://jsperf.com/undefineds). `void 0` is faster than `undefined` but longer than the alternatives.
 
 ### Remove unnecessary space after an operator
 
-Whitespace isn't always needed after an operator, and sometimes may be omitted:
+Whitespace isn't always needed after an operator and may sometimes be omitted:
 
 ```javascript
 typeof [] // before
