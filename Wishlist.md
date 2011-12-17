@@ -3,6 +3,10 @@ Wishlist
 
 This is a list of useful things that should be implementable in 140 bytes. Help out and try your hand at one!
 
+### Javascript Event Delegation
+
+We currently have [event handlers](https://gist.github.com/968186), how about event delegation like jQuery's `.on()` and `.delegate()`?
+
 ###  A poker chance calculator
 Poker chance calculator for four players while three cards are on river in less than 140 bytes. Function should returns an array of chance of player one to four. Function can get player hands like this
 
@@ -91,6 +95,11 @@ A baseline grid enabler for use when developing CSS styles and conforming to a v
 
 Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
 
+Granted
+=======
+
+The following have been successfully golfed under 140 bytes.
+
 ### URL Path Parsing
 
 A function that fetches named (or keyed) path values from the current URL for use in routing now that we can use history push states.
@@ -101,11 +110,6 @@ var page = uriPath('page'); // example.com/key/value/page/34
 ```
 
 [DONE](https://gist.github.com/1114620)
-
-Granted
-=======
-
-The following have been successfully golfed under 140 bytes.
 
 ### Cross-browser base64 encoder and decoder (140 bytes each)
 
