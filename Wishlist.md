@@ -8,6 +8,7 @@ This is a list of useful things that should be implementable in 140 bytes. Help 
 We currently have [event handlers](https://gist.github.com/968186), how about event delegation like jQuery's `.on()` and `.delegate()`?
 
 ###  A poker chance calculator
+
 Poker chance calculator for four players while three cards are on river in less than 140 bytes. Function should returns an array of chance of player one to four. Function can get player hands like this
 
 ```javascript
@@ -91,14 +92,14 @@ My real-life use case is bookmarklets, fwiw.
 
 A baseline grid enabler for use when developing CSS styles and conforming to a vertical rhythm.
 
-### Animated loading bar/spinner
-
-Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
-
 Granted
 =======
 
 The following have been successfully golfed under 140 bytes.
+
+### Animated loading bar/spinner
+
+Animated spinner in 138 bytes: https://gist.github.com/998900 - with a little [CSS styling](http://jsfiddle.net/fgnass/9BkjZ/) it looks like Apple's activity indicator.
 
 ### URL Path Parsing
 
