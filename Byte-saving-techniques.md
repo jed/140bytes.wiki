@@ -65,6 +65,13 @@ function(a){var b=1;...} // before
 function(a,b){b=1;...}   // after
 ```
 
+Please be careful as sometimes `var` declaration is shorter. Take the right decision in each case.
+
+```javascript
+function(a,b,c,d){b=1;c=2;d=3;...} // before
+function(a){var b=1,c=2,d=3;...}   // after
+```
+
 ### Re-use variables where possible
 
 Careful reuse of a variable that is no longer needed can save bytes.
