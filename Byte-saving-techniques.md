@@ -292,6 +292,16 @@ if(a^123) // after
 
 `parseInt(n, 36)` is not only a very small character to number conversion, it also has the added value of being case-insensitive, which may save a `.toLowerCase()`, like in [subzey's parseRoman function](https://gist.github.com/1040240).
 
+### Use current date to generate random integers
+
+As seen in [aemkei's Tetris game](https://gist.github.com/1672254#file_annotated.js). 
+
+```javascript
+i=0|Math.random()*100 // before
+i=new Date%100 // after
+```
+
+_Note:_ Do not use in fast loops, because the milliseconds might not change! 
 
 Strings
 -------
