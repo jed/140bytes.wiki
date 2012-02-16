@@ -423,6 +423,17 @@ Warning: this will only work if the contents of the Array are true-ish (except f
 ```
 See @jed's [UUID](https://gist.github.com/982883) function.
 
+### Use coercion to build strings with commas in them
+
+````javascript
+"rgb("+(x+8)+","+(y-20)+","+z+")"; // before
+"rgb("+[x+8,y-20,z]+")"; // after
+```
+Or if the first or last values are static:
+````javascript
+"rgb(255,"+(y-20)+",0)"; // before
+"rgb(255,"+[y-20,"0)"]; // after
+```
 Regular Expressions
 -------------------
 ### Use shortcuts
