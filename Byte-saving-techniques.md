@@ -281,6 +281,13 @@ i=i||0;i++ // before
 i=-~i      // after
 ```
 
+It can also be used to decrement a variable by flipping around the negation and complement:
+
+```javascript
+i=i||0;i-- // before
+i=~-i //after
+```
+
 ### Use `^` to check if numbers are not equal
 
 ```javascript
