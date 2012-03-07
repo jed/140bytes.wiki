@@ -369,7 +369,7 @@ if(!a)a=Infinity // before
 a=a||Infinity    // after
 ```
 
-### Use coercion to test for types
+### Coercion to test for types
 
 Instead of using `typeof x=='string'`, you can use `''+x===x`.
 
@@ -377,9 +377,19 @@ Instead of using `typeof x=='number'`, you can use `+x===x`. `+x` will coerce x 
 
 Instead of using `typeof x=='function'`, you can use `/^f/.test(typeof x)` as in @tkissing's [template engine](https://gist.github.com/1347239).
 
-### Deliberate false positives
+### Type-specific methods to test for types
 
-Instead of `typeof` you can sometimes use `x&&x.call` to test for a function or `x&&x.map` to test for an Array as in @tsaniel's [JSON stringify](https://gist.github.com/1087317). **Warning:** This will lead to wrong results if an object contains a `call` or `map` property or method.
+Another way to test types is to check if type-specific methods are available. (Seen on @adius [DOMinate](https://github.com/adius/DOMinate))
+
+The shortest method of strings is the `big()` method. So it's as simple as `if(x.big)`.  
+
+The same technique can be used for arrays with its `pop()` method. `if(x.pop)`  
+(You could also use `map()`, but it works on far fewer browsers)
+
+For functions it's `if(x.call)`.
+
+Furthermore this is even faster than string comparison.  
+**Warning:** This will lead to wrong results if properties or methods with those names were added.
 
 Arrays
 ------
