@@ -312,9 +312,9 @@ _Note:_ Do not use in fast loops, because the milliseconds might not change!
 
 Strings
 -------
-### Prefer `substr` over `substring`
+### Prefer `slice` over `substr` over `substring`
 
-Prefer `substr(start,length)` over `substring(start,stop)`. Omit the second parameter to fetch everything to the end of the string. Do not use negative positions. It may be shorter (e.g. `s.substr(-n)` fetches the last _n_ characters) but does not work in Internet Explorer (including version 9).
+Prefer `slice(start,stop)` over `substr(start,length)` over `substring(start,stop)`. Omit the second parameter to fetch everything to the end of the string. Do not use negative positions. It may be shorter (e.g. `s.substr(-n)` fetches the last _n_ characters) but does not work in Internet Explorer (including version 9).
 
 ### Split using `''`
 
