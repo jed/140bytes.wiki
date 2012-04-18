@@ -451,6 +451,10 @@ Or if the first or last values are static:
 "rgb(255,"+(y-20)+",0)"; // before
 "rgb(255,"+[y-20,"0)"]; // after
 ```
+
+### Use Arrays as Objects
+When you need to return an Object, re-use an already declared Array to store properties. An Array is of type 'object', after all. Make sure the field names don't collide with any of Array's intrinsic properties.
+
 Regular Expressions
 -------------------
 ### Use shortcuts
