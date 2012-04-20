@@ -285,7 +285,7 @@ It can also be used to decrement a variable by flipping around the negation and 
 
 ```javascript
 i=i||0;i-- // before
-i=~-i //after
+i=~-i      // after
 ```
 
 ### Use `^` to check if numbers are not equal
@@ -444,12 +444,13 @@ See @jed's [UUID](https://gist.github.com/982883) function.
 
 ````javascript
 "rgb("+(x+8)+","+(y-20)+","+z+")"; // before
-"rgb("+[x+8,y-20,z]+")"; // after
+"rgb("+[x+8,y-20,z]+")";           // after
 ```
 Or if the first or last values are static:
+
 ````javascript
 "rgb(255,"+(y-20)+",0)"; // before
-"rgb(255,"+[y-20,"0)"]; // after
+"rgb(255,"+[y-20,"0)"];  // after
 ```
 
 ### Use Arrays as Objects
