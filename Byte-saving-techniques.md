@@ -165,6 +165,15 @@ for(i=3;i--;)foo(),bar();   // before
 for(i=3;i--;bar())foo();    // after
 ```
 
+### for..in will not iterate over false - use this to trigger iteration
+
+If for..in encounters anything but an object (or string in any browser but ye olde IE), e.g. false or 0, it will silently continue without iteration.
+
+```javascript
+if(c)for(a in b)x(b[a]); // before
+for(a in c&&b)x(b[a]);   // after
+```
+
 Operators
 ---------
 ### Understand operator precedence
