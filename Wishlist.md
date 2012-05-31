@@ -78,7 +78,7 @@ My real-life use case is bookmarklets, fwiw.
 * Date.now => **[DONE](https://gist.github.com/1035932)**
 * Date.parse (for ISO parsing) => **[IN PROGRESS](https://gist.github.com/1053863)**
 * Date.prototype.toISOString => **[DONE](https://gist.github.com/1044533)**
-* Date.prototype.toJSON
+* Date.prototype.toJSON => **[DONE](https://gist.github.com/2840114)**
 * Function.prototype.bind => **[IN PROGRESS](https://gist.github.com/1039813)**
 * String.prototype.trim => **[DONE](https://gist.github.com/1035982)**
 * String.prototype.trimLeft => **[DONE](https://gist.github.com/1036520)**
