@@ -420,7 +420,7 @@ You may notice that the ```undefined``` turns empty. In fact, when we coerce an 
 ```
 b="";b+=x // before
 b=[b]+x   // after
-// Bonus: b=x+[b] uses same bytes as b=[b]+x, while b="";b=x+b uses one more byte over b="";b+=x.
+// Bonus: b=x+[b] uses same bytes as b=[b]+x, while b="";b=b+x uses one more byte over b="";b+=x.
 ```
 
 Another exploitation is also useful:
