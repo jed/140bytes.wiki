@@ -518,6 +518,13 @@ Booleans
 [!0,!1]      // after
 ```
 
+Boolean coercion can be useful, too. If coerced to Number (e.g. by prefixing a +), true will coerce to 1, false to 0. So a program that will test one condition to output 2 and another one to output 1 and 0 if none is met, can be reduced:
+
+```javascript
+x>7?2:x>4?1:0 // before
++(x>7)+(x>4)  // after
+```
+
 Functions
 ---------
 ### Shorten function names
