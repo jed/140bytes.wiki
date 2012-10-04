@@ -397,6 +397,8 @@ The same technique can be used for arrays with its `pop()` method. `if(x.pop)`
 
 For functions it's `if(x.call)`.
 
+If you're dealing with DOM nodes, you can check if node x is a textNode with `if(x.data)`.
+
 Furthermore this is even faster than string comparison.  
 **Warning:** This will lead to wrong results if properties or methods with those names were added.
 
