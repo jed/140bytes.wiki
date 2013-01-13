@@ -388,18 +388,20 @@ Instead of using `typeof x=='function'`, you can use `/^f/.test(typeof x)` as in
 
 ### Type-specific methods to test for types
 
-Another way to test types is to check if type-specific methods are available. (Seen on @adius [DOMinate](https://github.com/adius/DOMinate))
+Another way to test types is to check if type-specific methods are available. (Seen on @adius [DOMinate](https://github.com/adius/DOMinate)) 
 
-The shortest method of strings is the `big()` method. So it's as simple as `if(x.big)`.  
+Test the variable x with the shortest type specific method: 
 
-The same technique can be used for arrays with its `pop()` method. `if(x.pop)`  
-(You could also use `map()`, but it works on far fewer browsers)
+| Type | Test |
+|------|------|
+| String | x.big |
+| Number | x.toFixed |
+| Array | x.pop (x.map works on fewer browsers)|
+| Function | x.call |
+| textNode | x.data |
 
-For functions it's `if(x.call)`.
+This technique is even faster than string comparison!
 
-If you're dealing with DOM nodes, you can check if node x is a textNode with `if(x.data)`.
-
-Furthermore this is even faster than string comparison.  
 **Warning:** This will lead to wrong results if properties or methods with those names were added.
 
 Arrays
