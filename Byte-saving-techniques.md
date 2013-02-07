@@ -49,7 +49,7 @@ There are some functions which take no argument, and obviously you can reuse the
 
 ```
 ((a=b.pop(),b.pop())+c+a) // before
-((b.pop(a=b.pop())+c+a))  // after
+(b.pop(a=b.pop())+c+a)    // after
 ```
 
 If you're not sure if a function really takes no arguments, see if its ```.length``` is 0.
