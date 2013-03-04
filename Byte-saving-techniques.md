@@ -607,7 +607,7 @@ In the browser
 ------------
 ### Use browser objects to avoid logic
 
-Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's [parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @jed's [escapeHTML](https://gist.github.com/964847).
+Instead of writing your own logic, you can use browser anchor elements to parse URLs as in @jed's [parseURL](https://gist.github.com/964849), and text nodes to escape HTML as in @eligrey's [escapeHTML](https://gist.github.com/eligrey/1224209).
 
 ### Use global scope
 
