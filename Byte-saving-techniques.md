@@ -236,13 +236,6 @@ Math.round(a) // before
 a+.5|0        // after
 ```
 
-### Use `-~A` instead of `Math.ceil` for positive numbers
-
-```javascript
-Math.ceil(a) // before
--~a          // after
-```
-
 ### Use `AeB` format for large denary numbers
 
 This is equivalent to `A*Math.pow(10,B)`.
