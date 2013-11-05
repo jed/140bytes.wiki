@@ -99,11 +99,11 @@ var a=1,b=2,c;c=a;a=b;b=c // before
 var a=1,b=2;a=[b,b=a][0]  // after
 ```
 
-Alternatively, for numbers you can save another byte:
+Alternatively, for numbers you can save another two bytes:
 
 ```javascript
 var a=1,b=2;a=[b,b=a][0]  // before
-var a=1,b=2;a=b+a-(b=a)   // after
+var a=1,b=2;a+=b-(b=a)    // after
 ```
 
 ### Exploit coercion
