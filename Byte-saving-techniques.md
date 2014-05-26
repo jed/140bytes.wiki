@@ -629,6 +629,16 @@ x=this;a=[].slice.call(arguments,1);
 a=[x=this].slice.call(arguments,1);
 ```
 
+Booleans
+----------
+
+One way that minifiers are able to shave bytes off of JavaScript code is changing the way booleans are used, from @darkwing [blog](http://davidwalsh.name/javascript-booleans):
+
+```javascript
+true === !0 // before, save 2 chars
+false === !1 // after, save 3 chars
+```
+
 APIs
 ----
 ### Pass static data via argument where possible
