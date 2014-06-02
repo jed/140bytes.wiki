@@ -242,6 +242,13 @@ Math.round(a) // before
 a+.5|0        // after
 ```
 
+Also, for negative number just change `+.5|0` to `-.5|0`
+
+```javascript
+Math.round(-a) // before
+-a-.5|0        // after
+```
+
 ### Use `AeB` format for large denary numbers
 
 This is equivalent to `A*Math.pow(10,B)`.
@@ -361,7 +368,7 @@ First, because this RegExp implicit is 1 byte shorter, but you get the added val
 
 **Warning:** This will fail when you search with an invalid regular expression. For example, ```'.'``` as ```/./``` matches any character, ```'+'``` as /+/ gives an error so you'd want to ensure you know what the value is.
 
-### Use `replace` or `.exec` for powerful string iteration
+### Use `.replace` or `.exec` for powerful string iteration
 
 Since the `.replace` method can take a function as its second argument, it can handle a lot of iteration bookkeeping for you. You can see this exploited in @jed's [templates](https://gist.github.com/964762) and [UUID](https://gist.github.com/982883) functions.
 
