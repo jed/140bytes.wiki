@@ -484,9 +484,9 @@ When you need to return an Object, re-use an already declared Array to store pro
 
 ### Test if Array has Several Elements
 
-You can write `if(array[1])` instead of `if(array.length > 1)`
+You can write `if(array[1])` instead of `if(array.length > 1)`.
 
-**Warning:** This doesn't work when the item `array[1]` is falsy! So only use it when you can be sure that it's not.
+**Warning:** This doesn't work when the item `array[1]` is falsy! So only use it when you can be sure that it's not. You can use `if(1 in array)` in that case.
 
 Regular Expressions
 -------------------
