@@ -602,7 +602,7 @@ l=Function("x","console.log(x)")     // after
 
 ### The `return` statement
 
-When returning anything but a variable, there’s no need to use a space after `return`:
+When returning anything but an expression starting with an alphanumeric character, there’s no need to use a space after `return`:
 
 ```js
 return ['foo',42,'bar']; // before
@@ -639,8 +639,8 @@ Delimiters
 Only use `;` where necessary. Encapsulate in other statements if possible, e.g.
 
 ```javascript
-x=this;a=[].slice.call(arguments,1);
-a=[x=this].slice.call(arguments,1);
+x=this;a=[].slice.call(arguments,1); // before
+a=[x=this].slice.call(arguments,1);  // after
 ```
 
 APIs
