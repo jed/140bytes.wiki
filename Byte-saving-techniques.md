@@ -492,7 +492,7 @@ Regular Expressions
 -------------------
 ### Use shortcuts
 
-`\d` is short for `[0-9]` and `\w` is short for `[A-Z_a-z0-9_]`. `\s` matches whitespace. Upper case shortcuts are inverted, e.g. `\D` matches non-digits. You can use these shortcuts inside character classes, e.g. `[\dA-F]` matches hex characters.
+`\d` is short for `[0-9]` and `\w` is short for `[A-Za-z0-9_]`. `\s` matches whitespace. Upper case shortcuts are inverted, e.g. `\D` matches non-digits. You can use these shortcuts inside character classes, e.g. `[\dA-F]` matches hex characters.
 
 `\b` does not match a character but a word boundary where a word and a non-word character met (or vice versa). `\B` matches everywhere except at word boundaries. Some other shortcuts do _not_ work, e.g. `\Q...\E`. For a full list check the ECMA column in the [Regular Expression Flavor Comparison](http://www.regular-expressions.info/refflavors.html).
 
@@ -593,8 +593,8 @@ now = +new Date   // after
 Some constructors don't actually require the `new` keyword.
 
 ```javascript
-r=new Regexp(".",g) // before
-r=Regexp(".",g)     // after
+r=new RegExp(".",g) // before
+r=RegExp(".",g)     // after
 
 l=new Function("x","console.log(x)") // before
 l=Function("x","console.log(x)")     // after
