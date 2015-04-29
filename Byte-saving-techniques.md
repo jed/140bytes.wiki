@@ -47,9 +47,9 @@ x(a=b<<1+a,1);   // after
 
 There are some functions which take no argument, and obviously you can reuse the parentheses when calling them. See @snowlord's [RPN](https://gist.github.com/1276436) function.
 
-```
-((a=b.pop(),b.pop())+c+a) // before
-(b.pop(a=b.pop())+c+a)    // after
+```javascript
+((a=b.pop(),b.pop())+c+a); // before
+(b.pop(a=b.pop())+c+a);    // after
 ```
 
 If you're not sure if a function really takes no arguments, see if its ```.length``` is 0.
