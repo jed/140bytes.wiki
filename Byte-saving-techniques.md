@@ -633,7 +633,7 @@ Instead of writing your own logic, you can use browser anchor elements to parse 
 
 Since `window` is the global object in a browser, you can directly reference any property of it. This is well known for things like `document` and `location`, but it's also useful for other properties like `innerWidth`, as shown in @bmiedlar's [screensaver](https://gist.github.com/981915).
 
-### A better way to document.getElementById()
+### A better way to getElementById()
 
 Saves 27 bytes.
 
