@@ -623,6 +623,21 @@ new function(){...}  // after, if you plan on returning an object and can use `t
 !function(){...}()   // after, if you don't need to return anything
 ```
 
+### Shorten function keyword with Function object
+
+This is most useful with multiple function calls. However, both parameters must be strings, which may be a good or bad thing, so use this wisely.
+
+```javascript
+function a(a){return a}
+function b(b){return b}
+function c(c){return c} //before
+
+var f=Function,
+a=f('a','return a'),
+b=f('b','return b'),
+c=f('c','return c') //after
+```
+
 In the browser
 ------------
 ### Use browser objects to avoid logic
