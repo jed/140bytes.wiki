@@ -54,6 +54,22 @@ There are some functions which take no argument, and obviously you can reuse the
 
 If you're not sure if a function really takes no arguments, see if its ```.length``` is 0.
 
+### setInterval and setTimeout hacks
+
+Use strings instead of functions in setInterval and setTimeout.
+
+```javascript
+setInterval(function(){console.log("z")},100) // before
+setInterval('console.log("z")',100) // after
+```
+
+`setInterval` and `setTimeout` default to the browser's fastest possible time interval (usually 1ms in most modern browsers) if the second argument is left out.
+
+```javascript
+setInterval('console.log("z")',1) // before
+setInterval('console.log("z")') // after
+```
+
 Variables
 ---------
 ### Use placeholder arguments instead of `var`
