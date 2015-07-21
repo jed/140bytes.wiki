@@ -54,7 +54,7 @@ There are some functions which take no argument, and obviously you can reuse the
 
 If you're not sure if a function really takes no arguments, see if its ```.length``` is 0.
 
-### setInterval and setTimeout hacks
+### `setInterval` and `setTimeout` hacks
 
 Use strings instead of functions in setInterval and setTimeout.
 
@@ -639,7 +639,7 @@ new function(){...}  // after, if you plan on returning an object and can use `t
 !function(){...}()   // after, if you don't need to return anything
 ```
 
-### Shorten function keyword with Function object
+### Shorten `function` with `Function`
 
 This is most useful with multiple function calls. However, both parameters must be strings, which may be a good or bad thing, so use this wisely.
 
@@ -664,7 +664,7 @@ Instead of writing your own logic, you can use browser anchor elements to parse 
 
 Since `window` is the global object in a browser, you can directly reference any property of it. This is well known for things like `document` and `location`, but it's also useful for other properties like `innerWidth`, as shown in @bmiedlar's [screensaver](https://gist.github.com/981915).
 
-### A better way to getElementById()
+### A better way to `getElementById()`
 
 Saves 27 bytes.
 
