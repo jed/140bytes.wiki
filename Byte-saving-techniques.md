@@ -113,6 +113,7 @@ An array can be used as a temporary placeholder to avoid declaring another varia
 ```javascript
 var a=1,b=2,c;c=a;a=b;b=c // before
 var a=1,b=2;a=[b,b=a][0]  // after
+var a=1,b=2;a=b^a^(b=a)   // after - not as useful, but can come in handy
 ```
 
 Alternatively, for numbers you can save another two bytes:
