@@ -394,6 +394,7 @@ Since the `.replace` method can take a function as its second argument, it can h
 ```javascript
 for(a="",i=32;i--;)a+=0 // before
 a=Array(33).join(0)     // after
+a="0".repeat(32)        // ES6
 ```
 
 Conditionals
