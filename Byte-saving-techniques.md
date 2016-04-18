@@ -167,6 +167,7 @@ for(a=[1,2,3,4,5],i=0;b=a[i++];){...}
 ```javascript
 a=[];i=0;for(b in window)a[i++]=b // before
 a=[];i=0;for(a[i++]in window)     // after
+a=Object.keys(window)             // ES6 (not same as key in window, only returns own)
 ```
 
 Coercion Hint: you can coerce the counter from an array: `i=a=[];for(a[i++]in window);`
