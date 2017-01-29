@@ -39,8 +39,8 @@ arguments[0]&&(cb=alert)       // works only if arguments[0] coerces to true
 Save delimiters by processing stuff within (unused) arguments
 
 ```javascript
-a=b<<1+a;x(a,1); // before
-x(a=b<<1+a,1);   // after
+a+=b<<1;x(a,1); // before
+x(a+=b<<1,1);   // after
 ```
 
 ### Reuse parenthesis of the function call
