@@ -472,7 +472,7 @@ You can use `''+array` instead of `array.join(',')` since the default separator 
 
 Warning: this will only work if the contents of the Array are true-ish (except false) and consist of Strings (will not be quoted!), Numbers or Booleans, Objects and Arrays within arrays may lead to unwanted results:
 
-````javascript
+```javascript
 ''+[1,true,false,{x:1},0,'',2,['test',2]]
 // "1,true,false,[object Object],0,,2,test,2"
 ```
@@ -487,13 +487,13 @@ See @jed's [UUID](https://gist.github.com/982883) function.
 
 ### Use coercion to build strings with commas in them
 
-````javascript
+```javascript
 "rgb("+(x+8)+","+(y-20)+","+z+")"; // before
 "rgb("+[x+8,y-20,z]+")";           // after
 ```
 Or if the first or last values are static:
 
-````javascript
+```javascript
 "rgb(255,"+(y-20)+",0)"; // before
 "rgb(255,"+[y-20,"0)"];  // after
 ```
