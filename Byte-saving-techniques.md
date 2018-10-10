@@ -567,13 +567,6 @@ x>7?2:x>4?1:0 // before
 +(x>7)+(x>4)  // after
 ```
 
-One way that minifiers are able to shave bytes off of JavaScript code is changing the way booleans are used, from David Walsh [blog](http://davidwalsh.name/javascript-booleans):
-
-```javascript
-true === !0 // before, save 2 chars
-false === !1 // after, save 3 chars
-```
-
 Functions
 ---------
 ### Shorten function names
